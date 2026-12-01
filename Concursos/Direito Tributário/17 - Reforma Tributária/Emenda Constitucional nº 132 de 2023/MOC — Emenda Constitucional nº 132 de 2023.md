@@ -1,6 +1,51 @@
 
+## Calendário de Mudanças
 
 ![[Pasted image 20260809172912.png]]
+
+---
+## Resumo dos Novos Tributos
+
+- CBS = IPI + COFINS + PIS
+- IBS = ISSQN + ICMS
+
+![[reforma-tributaria-web-01.webp]]
+
+### Exceções
+
+#### Regimes Específicos
+
+- Aviação Regional
+- Hotelaria
+- Parques
+- Bares e Restaurantes
+- Saneamento e Rodovias
+- Transporte coletivo rodoviário, ferroviário, hidroviário e aéreo
+
+#### Isenção Total de Alíquota
+
+- Taxistas
+- Produtos hortícolas, frutas e ovos
+
+#### Alíquota reduzida em 60%
+
+- Educação
+- Saúde
+- Medicamentos
+- Produções artísticas, culturais, jornalísticas e audiovisuais
+
+#### Cesta Básica
+
+- Criação da Cesta Básica Nacional (redução a alíquota zero)
+- Extensão para outros alimentos (alíquota reduzida em 60% e direito a cashback)
+
+#### Biocombustível
+
+- Carros elétricos e biocombustível terão incentivos até 2032
+
+![[reforma-tributaria-web-02b.webp]]
+
+
 
 ---
 ## Incentivos Regionais - Art. 43

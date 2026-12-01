@@ -30,10 +30,10 @@ updated: 2026-03-11T21:40:00
 - ==🟠Extração==, será ==🔴cobrando independente da destinação==.
 	- Alíquota máxima de ==🟠1% do valor de mercado do produto==.
 - 50% da arrecadação da União com ISSQN/IPI/IS será entregue:
-	- 21.5% ao Fundo de Participação dos Estados e do Distrito Federal
-	- 22.5% Fundo de Participação dos Municípios
-	- 3% para aplicação em Programas de Financiamento ao Setor Produtivo das Regiões Norte, Nordeste e Centro-Oeste.
-	- 3 parcelas de 1% ao Fundo de Participação  dos Município, entregue no primeiro decêndio do mês de julho/setembro/dezembro de cada ano.
+	- 21.5% ao Fundo de Participação dos Estados e do Distrito Federal (FPE)
+	- 22.5% Fundo de Participação dos Municípios (FPM)
+	- 3% destinados a para aplicação em Programas de Financiamento ao Setor Produtivo das Regiões Norte, Nordeste e Centro-Oeste.
+	- 3 parcelas de 1% ao Fundo de Participação  dos Município (FPM), entregue no primeiro decêndio do mês de julho/setembro/dezembro de cada ano.
 - 10% da arrecadação da União com IPI/IS será entregue aos Estados e ao Distrito Federal, proporcionalmente ao valor das respectivas exportações de produtos industrializados.
 	- 25% irá para os municípios
 

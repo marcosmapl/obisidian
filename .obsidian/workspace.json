@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
+                "file": "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto Seletivo (IS).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC — Emenda Constitucional nº 132 de 2023"
+              "title": "Imposto Seletivo (IS)"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 544.1692314147949
+    "width": 384.16926193237305
   },
   "right": {
     "id": "33f03e2e0ac9e038",
@@ -159,6 +159,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto Seletivo (IS).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -198,7 +199,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -218,8 +219,22 @@
   },
   "active": "bae98454a59ca6ff",
   "lastOpenFiles": [
-    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto Seletivo (IS).md",
+    "Concursos/Direito Tributário/06 - Tributos/Contribuições Especiais.md",
+    "Concursos/Direito Tributário/06 - Tributos/Contribuição Estadual sobre Produtos Primários e Semielaborados.md",
+    "Concursos/Direito Tributário/06 - Tributos/Contribuição para o Custeio do serviço de Iluminação Pública (COSIP).md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
+    "Media/reforma-tributaria-web-02b.webp",
+    "Media/reforma-tributaria-web-01.webp",
+    "Media/Pasted image 20261201052934.png",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/MOC — Reforma Tributária.md",
+    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Bicondicional Lógica.md",
+    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Lógica Proposicional.md",
+    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Leis do Pensamento.md",
+    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Quantificadores.md",
+    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Disjunção Lógica.md",
+    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/MOC — Estruturas Lógicas.md",
+    "Concursos/Raciocínio Lógico/01 - Conceitos Fundamentais/MOC — Conceitos Fundamentais.md",
+    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto Seletivo (IS).md",
     "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto sobre Circulação de Mercadorias e Serviços (ICMS).md",
     "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Cálculo Imposto por Fora.md",
     "Media/Pasted image 20261126001835.png",
