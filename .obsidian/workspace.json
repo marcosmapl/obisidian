@@ -4,21 +4,29 @@
     "type": "split",
     "children": [
       {
-        "id": "bf22110e27b0284a",
+        "id": "e63ea910d088eb75",
         "type": "tabs",
         "children": [
           {
-            "id": "bae98454a59ca6ff",
+            "id": "f3b99b1617d4bd13",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
+<<<<<<< HEAD
                 "file": "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto Seletivo (IS).md",
+=======
+                "file": "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/MOC — Computação em Nuvem.md",
+>>>>>>> caebf645de2ab365d77cd1f5cf14fb27994588ce
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
+<<<<<<< HEAD
               "title": "Imposto Seletivo (IS)"
+=======
+              "title": "MOC — Computação em Nuvem"
+>>>>>>> caebf645de2ab365d77cd1f5cf14fb27994588ce
             }
           }
         ]
@@ -83,7 +91,11 @@
       }
     ],
     "direction": "horizontal",
+<<<<<<< HEAD
     "width": 384.16926193237305
+=======
+    "width": 380.5
+>>>>>>> caebf645de2ab365d77cd1f5cf14fb27994588ce
   },
   "right": {
     "id": "33f03e2e0ac9e038",
@@ -189,7 +201,7 @@
             }
           },
           {
-            "id": "10b34bb78ea22e3d",
+            "id": "8bea4aee839ff2f7",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -217,8 +229,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "bae98454a59ca6ff",
+  "active": "f3b99b1617d4bd13",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "Concursos/Direito Tributário/06 - Tributos/Contribuições Especiais.md",
     "Concursos/Direito Tributário/06 - Tributos/Contribuição Estadual sobre Produtos Primários e Semielaborados.md",
     "Concursos/Direito Tributário/06 - Tributos/Contribuição para o Custeio do serviço de Iluminação Pública (COSIP).md",
@@ -240,7 +253,19 @@
     "Media/Pasted image 20261126001835.png",
     "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Cálculo Imposto por Dentro.md",
     "Media/Pasted image 20261126001656.png",
+=======
+    "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/Armazenamento em Nuvem.md",
+    "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/MOC — Computação em Nuvem.md",
+    "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/Modelos de Implantação.md",
+    "Características Essenciais.md",
+    "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/Conceitos Fundamentais.md",
+>>>>>>> caebf645de2ab365d77cd1f5cf14fb27994588ce
     "Media/download.svg",
+    "Media/Pasted image 20261126001835.png",
+    "Media/Pasted image 20261126001656.png",
+    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Cálculo Imposto por Fora.md",
+    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Cálculo Imposto por Dentro.md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
     "Media/Pasted image 20261118111132.png",
     "Media/Pasted image 20261118111116.png",
     "Concursos/Direito Tributário/06 - Tributos/Contribuições de Melhoria.md",
