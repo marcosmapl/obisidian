@@ -1,32 +1,24 @@
 {
   "main": {
-    "id": "b9de3cecfb1e25d0",
+    "id": "053fec145d40ad5b",
     "type": "split",
     "children": [
       {
-        "id": "e63ea910d088eb75",
+        "id": "c15d0a6c5078a863",
         "type": "tabs",
         "children": [
           {
-            "id": "f3b99b1617d4bd13",
+            "id": "01c7f0a2cc8405c8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-<<<<<<< HEAD
-                "file": "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto Seletivo (IS).md",
-=======
-                "file": "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/MOC — Computação em Nuvem.md",
->>>>>>> caebf645de2ab365d77cd1f5cf14fb27994588ce
+                "file": "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro/MOC — Jurisdição e Controle Aduaneiro.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-<<<<<<< HEAD
-              "title": "Imposto Seletivo (IS)"
-=======
-              "title": "MOC — Computação em Nuvem"
->>>>>>> caebf645de2ab365d77cd1f5cf14fb27994588ce
+              "title": "MOC — Jurisdição e Controle Aduaneiro"
             }
           }
         ]
@@ -35,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "1fce4f7490e7aad3",
+    "id": "103309bd428e010b",
     "type": "split",
     "children": [
       {
-        "id": "1755e5d9c56721b3",
+        "id": "b1112981be882c32",
         "type": "tabs",
         "children": [
           {
-            "id": "952e3d6edb3b5b9e",
+            "id": "99c282448ff82ab3",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -58,7 +50,7 @@
             }
           },
           {
-            "id": "50e6236ed93eaa5e",
+            "id": "8061934d587ae06b",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -75,7 +67,7 @@
             }
           },
           {
-            "id": "6b0b7a6efc7f5ad7",
+            "id": "82259b6b6ddd9dea",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -91,26 +83,23 @@
       }
     ],
     "direction": "horizontal",
-<<<<<<< HEAD
-    "width": 384.16926193237305
-=======
-    "width": 380.5
->>>>>>> caebf645de2ab365d77cd1f5cf14fb27994588ce
+    "width": 360.5
   },
   "right": {
-    "id": "33f03e2e0ac9e038",
+    "id": "3f0199eed23fed12",
     "type": "split",
     "children": [
       {
-        "id": "6aa88e88f9db5ed0",
+        "id": "4a84cb73e3bec3d6",
         "type": "tabs",
         "children": [
           {
-            "id": "557f280775365e6d",
+            "id": "f906e5c1e56126ca",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro/MOC — Jurisdição e Controle Aduaneiro.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -124,11 +113,12 @@
             }
           },
           {
-            "id": "1a423bb39b3b9387",
+            "id": "e8cebef56a8437ec",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro/MOC — Jurisdição e Controle Aduaneiro.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -137,7 +127,7 @@
             }
           },
           {
-            "id": "d661c0b3a381fce9",
+            "id": "d187948d5aca60e5",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -152,7 +142,7 @@
             }
           },
           {
-            "id": "7ae96b1d5f60410d",
+            "id": "636597903f1696fb",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -166,12 +156,12 @@
             }
           },
           {
-            "id": "469a19b5eb58298a",
+            "id": "c440628e32d1a2f4",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto Seletivo (IS).md",
+                "file": "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro/MOC — Jurisdição e Controle Aduaneiro.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,27 +171,7 @@
             }
           },
           {
-            "id": "43999c7560f41a51",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
-            }
-          },
-          {
-            "id": "8e6b923f3c1f8855",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
-            }
-          },
-          {
-            "id": "8bea4aee839ff2f7",
+            "id": "7b61dc95ede557bd",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -229,48 +199,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f3b99b1617d4bd13",
+  "active": "c440628e32d1a2f4",
   "lastOpenFiles": [
-<<<<<<< HEAD
-    "Concursos/Direito Tributário/06 - Tributos/Contribuições Especiais.md",
-    "Concursos/Direito Tributário/06 - Tributos/Contribuição Estadual sobre Produtos Primários e Semielaborados.md",
-    "Concursos/Direito Tributário/06 - Tributos/Contribuição para o Custeio do serviço de Iluminação Pública (COSIP).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
-    "Media/reforma-tributaria-web-02b.webp",
-    "Media/reforma-tributaria-web-01.webp",
-    "Media/Pasted image 20261201052934.png",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/MOC — Reforma Tributária.md",
-    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Bicondicional Lógica.md",
-    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Lógica Proposicional.md",
-    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Leis do Pensamento.md",
-    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Quantificadores.md",
-    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/Disjunção Lógica.md",
-    "Concursos/Raciocínio Lógico/02 - Estruturas Lógicas/MOC — Estruturas Lógicas.md",
-    "Concursos/Raciocínio Lógico/01 - Conceitos Fundamentais/MOC — Conceitos Fundamentais.md",
-    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto Seletivo (IS).md",
-    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Imposto sobre Circulação de Mercadorias e Serviços (ICMS).md",
-    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Cálculo Imposto por Fora.md",
-    "Media/Pasted image 20261126001835.png",
-    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Cálculo Imposto por Dentro.md",
-    "Media/Pasted image 20261126001656.png",
-=======
-    "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/Armazenamento em Nuvem.md",
-    "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/MOC — Computação em Nuvem.md",
-    "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/Modelos de Implantação.md",
-    "Características Essenciais.md",
-    "Concursos/Tecnologia da Informação/17 - Computação em Nuvem/Conceitos Fundamentais.md",
->>>>>>> caebf645de2ab365d77cd1f5cf14fb27994588ce
-    "Media/download.svg",
-    "Media/Pasted image 20261126001835.png",
-    "Media/Pasted image 20261126001656.png",
-    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Cálculo Imposto por Fora.md",
-    "Concursos/Direito Tributário/07 - Impostos por Competência Constitucional/Cálculo Imposto por Dentro.md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
-    "Media/Pasted image 20261118111132.png",
-    "Media/Pasted image 20261118111116.png",
-    "Concursos/Direito Tributário/06 - Tributos/Contribuições de Melhoria.md",
-    "Concursos/Direito Tributário/18 - Jurisprudência/Súmula nº 407 (STJ).md",
-    "Concursos/Direito Tributário/06 - Tributos/Taxa.md",
-    "Concursos/Direito Tributário/06 - Tributos/Preço Público (Tarifa).md"
+    "Concursos/Legislação Aduaneira/MOC — Legislação Aduaneira.md",
+    "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro/MOC — Jurisdição e Controle Aduaneiro.md",
+    "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro",
+    "Concursos/Direito Tributário/MOC — Direito Tributário.md",
+    "Concursos/Estatística/Estatística.md",
+    "Concursos/Legislação Aduaneira"
   ]
 }
