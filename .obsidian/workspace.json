@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Discursivas/Peça Prática 01 - Clínica Pediátrica Pequenos Curumins LTDA (Direito Tributário).md",
+                "file": "Concursos/Legislação Tributária Municipal/Lei 2.833 de 2021 (ISSQN).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Peça Prática 01 - Clínica Pediátrica Pequenos Curumins LTDA (Direito Tributário)"
+              "title": "Lei 2.833 de 2021 (ISSQN)"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "opinião modificada",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 360.5
+    "width": 275.19011306762695,
+    "collapsed": true
   },
   "right": {
     "id": "3f0199eed23fed12",
@@ -161,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Discursivas/Peça Prática 01 - Clínica Pediátrica Pequenos Curumins LTDA (Direito Tributário).md",
+                "file": "Concursos/Legislação Tributária Municipal/Lei 2.833 de 2021 (ISSQN).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,11 +192,11 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 237.3333740234375
+    "width": 349.5916748046875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -209,10 +210,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "671527f93b92121b",
+  "active": "c440628e32d1a2f4",
   "lastOpenFiles": [
-    "Concursos/Discursivas/Discursivas.md",
+    "Concursos/Auditoria/17 - Auditoria Governamental/ISSAI (NBASP) 100.md",
+    "Media/Pasted image 20261208115441.png",
+    "Media/Pasted image 20261208114824.png",
+    "Media/Pasted image 20261208113438.png",
     "Concursos/Discursivas/Peça Prática 01 - Clínica Pediátrica Pequenos Curumins LTDA (Direito Tributário).md",
+    "Concursos/Discursivas/Discursivas.md",
     "Concursos/Direito Tributário/01 - Conceitos Fundamentais/MOC — Conceitos Fundamentais.md",
     "Concursos/Discursivas",
     "Concursos/Direito Tributário/00 - Código Tributário Nacional/MOC — Código Tributário Nacional.md",

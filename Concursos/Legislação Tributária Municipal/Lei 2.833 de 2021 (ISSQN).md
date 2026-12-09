@@ -1,127 +1,77 @@
 
 
-## Disposições Gerais
 
-- Fato gerador: **Prestação de serviços** constantes na lista Anexo I (Art. 1º)
-	- Incide também em **importação de serviços** ou aqueles **iniciados no exterior do País**
-	- Serviços listados ==não estão sujeitos ao ICMS==
-	- Incide em serviços prestados mediante utilização de **bens e serviços públicos explorados economicamente**
-- ==Não Incide==
-	- **Exportações** de serviços
-	- Prestação de serviços:
-		- Em **relação de emprego**
-		- **Trabalhadores avulsos**
-		- **Diretores** e **membros** de **conselho consultivo** ou de **conselho fiscal de sociedades e fundações**
-		- **Sócios-gerentes e dos gerentes-delegados**
-	- Valor intermediado no **mercado de títulos e valores mobiliários**
-	- Valor dos **depósitos bancários**, o **principal, juros e acréscimos moratórios** relativos a **operações de crédito realizadas por instituições financeiras**
-
-
----
-## Local de Prestação
-
-### Regra Geral
-
-- **Estabelecimento prestador** ou, na falta do estabelecimento, no local do **domicílio do prestador** (Art. 3º)
-
-> [!info] Estabelecimento Prestador
-> Local onde o contribuinte **desenvolva a atividade** de prestar serviços, de modo permanente ou temporário, e que configure unidade econômica ou profissional.
-
-### Regras Especiais
-
-#### Estabelecimento ou Domicílio do Tomador ou Intermediários
-
-- Importação
-- Descumprimento da Alíquota mínima de 2%.
-
-#### Estabelecimento ou Domicílio do Tomador
-
-- Fornecimento de Mão de Obra
-- Planos de saúdo (humano e animal)
-- Administradoras de cartão de crédito, fundos e de consórcio
-- Arrendamento mercantil (leasing)
-
-#### Local de Execução
-
-- Obras de construção e instalação de peças/produtos/equipamentos
-- Fiscalização da obra
-- Guincho/guindaste
-- Varrição, tratamento, destinação de lixo
-- Limpeza, conservação de vias e logradouros públicos, imóveis, parques
-- Decoração e jardinagem
-- Escoramento e contenção de encostas
-- Serviços de diversão e lazer (==exceto produção de eventos==)
-
-#### Local da Instalação
-
-- Andaimes, palcos e outras estruturas
-
-#### Feira e Exposição
-
-- Quanto a seu planejamento, organização e administração
-
-#### Demolição
-
-- Na demolição
-
-#### Edificações
-
-- Reparação e reforma de edifícios, estradas, pontes, etc.
-
-#### Controle, Limpeza, Dragagem e Tratamento
-
-- Efluentes e agentes físicos, químicos e biológicos
-- Rios, portos, canais, lagos, etc.
-
-#### Florestamento
-
-- Florestamento e exploração florestal
-
-#### Porto, terminal rodoviário etc.
-
-- Operação, movimentação logística vinculados aos terminais de transporte
-
-#### Armazenamento
-
-- Depósito, carga, descarga e guarda do bem
-- Estacionado (veículo terrestre, aeronave ou embarcação)
-- Vigiado, segurado, monitorado (bem, semoventes ou domicílio das pessoas)
-
----
-## Contribuinte
+## Art. 5º - Contribuinte
 
 > [!importante] É o **prestador** do serviço
 
-São **responsáveis** pelo crédito tributário do ISSQN:
-- **Tomador** ou **intermediário** de serviço proveniente do **exterior**
-- **Pessoa jurídica tomadora** de serviços de:
-	- **Cessão de estruturas** (andaimes, palcos ...)
-	- Execução de **obras de construção**
-	- **Demolição**
-	- **Reparação, reforma de edifícios, estradas**
-	- Varrição, tratamento, reciclagem, etc. de **lixo ou resíduos**
-	- **Limpeza e conservação de vias e logradouros públicos, imóveis, piscinas, parques**, etc.
-	- Controle e tratamento de **efluentes**
-	- Florestamento, reflorestamento, **exploração florestal**
-	- **Vigilância**
-	- **Monitoramento** de bens, de pessoas e de semoventes
-	- Fornecimento de **MO**
-	- **Planejamento, organização de feiras, exposições**, etc.
-- **Pessoa jurídica** classificada como **substituto tributário**
-- **Pessoa jurídica** classificada como **responsável solidário**
+---
+## Art. 6º - Responsáveis Tributários
 
-> [!important] Tomador do serviço **pessoa jurídica** é **responsável solidário** pelo ISSQN e **deve reter e recolher o seu montante** quando o prestador obrigado à emissão de Nota Fiscal de Serviços Eletrônica ==não== o fizer! (Art. 6º§ 5º)
+- I - ==🔵Tomador ou intermediário== de serviço ==🟣proveniente do exterior== ou cuja prestação se tenha ==🟣iniciado no exterior== do País;
+- II - ==🔵PJ==, ==🔴ainda que imune ou isenta==, ==🔵tomadora ou intermediária== de serviços de:
+	- 3.05 - ==🟣Cessão de estruturas== (andaimes, palcos ...)
+	- 7.02 - Execução de ==🟣obras de construção== e instalação de produtos/equipamentos
+		- ==🔴EXCETO==: mercadorias produzidas pelo prestador fora do local da prestação → ==🟢ICMS==
+	- 7.04 - ==🟣Demolição==
+	- 7.05 - ==🟣Reparação, reforma de edifícios==, estradas, pontes, portos e etc.
+		- ==🔴EXCETO==: mercadorias produzidas pelo prestador fora do local da prestação → ==🟢ICMS==
+	- 7.09 - Varrição, tratamento, reciclagem, etc. de ==🟣lixo ou resíduos==
+	- 7.10 - ==🟣Limpeza e conservação de vias e logradouros público==s, imóveis, piscinas, parques, etc.
+	- 7.12 - Controle e tratamento de ==🟣efluentes==
+	- 7.16 - Florestamento, reflorestamento, ==🟣exploração florestal==
+	- 7.17 - Escoramento, ==🟣contenção de encostas==.
+	- 7.19 - ==🟣Fiscalização da execução de obras==.
+	- 11.02 - ==🟣Vigilância, Monitoramento== de bens, de pessoas e de semoventes
+	- 17.05 - Fornecimento de ==🟣Mão de Obra==
+	- 17.10 - ==🟣Planejamento, organização de feiras==, exposições, etc.
+- III - PJ classificada como ==🔵Substituto Tributário==.
+- IV - PJ classificada como ==🔵Responsável Solidário==.
+- VI - ==🟣Credenciadoras e as Emissoras de Cartões de Crédito e Débito==, pelo Imposto devido pelas bandeiras para os serviços do subitem 15.01 - Administração de fundos quaisquer, de consórcio, de cartão de crédito ou débito e congêneres, de carteira de clientes, de cheques pré-datados e congêneres.
+
+> [!important] Tomador do serviço **pessoa jurídica** é **responsável solidário** pelo ==🟢ISSQN== e **deve reter e recolher o seu montante** quando o prestador obrigado à emissão de Nota Fiscal de Serviços Eletrônica ==não== o fizer! (Art. 6º§ 5º)
+
+### § 2º - Dispensa de retenção pelo Tomador
+
+- Quando fizer uso da ==🔵Nota Fiscal de Serviços Avulsa== emitida pela SEMEF.
+- ==🔵Tomador== fica ==🟠dispensado de reter o ISSQN==.
 
 ---
-## Base de Cálculo
+## Art. 7º - Base de Cálculo
 
-**Base de cálculo** do imposto é o **preço do serviço** (Art. 6º)
+- ==🔵BC== do imposto é o ==🟣preço do serviço==
 
-- Admite-se o **arbitramento e estimativa** da **base de cálculo do imposto**, nas situações tipificadas na legislação municipal, ==desde que não resulte, direta ou indiretamente, em carga tributária menor== que a decorrente da aplicação da **alíquota mínima** (Art. 7º § 1º)
+### § 1º - Arbitramento da BC
+
+-  Admite-se o ==🟣arbitramento e estimativa== nas situações tipificadas na legislação municipal
+- Desde que ==🔴NÃO resulte, direta ou indiretamente, em carga tributária menor== que a decorrente da aplicação da ==🔵alíquota mínima==.
+
+### § 2º - Base de Cálculo proporcional
+
 - **Base de cálculo proporcional** para **serviços prestados parcialmente** no território do Município (Art. 7º § 2º)
 
-> [!info] Materiais fornecidos e Subempreitadas
+### § 3º - Materiais Fornecidos pelo Prestador
+
+- Não integram a BC do ISSQN:
+	- ==🟣Materiais fornecidos pelo prestador== dos serviços previstos nos subitens 7.02 (obras de construção) e 7.05 (reparação e reforma de edifícios)
+	- ==🔵Subempreitadas== já tributadas
+
+### § 4º - Percentual limite de dedução
+
+> [!info] Limite de Dedução
 > Contribuinte poderá aferir a **base de cálculo do ISSQN** como o preço do serviço, ==excluindo-se até 60%== deste valor, a título dos **materiais fornecidos** e das **subempreitadas já tributadas**. Art. 7º, § 4)
+
+### § 5º - Percentual base de retenção
+
+> [!info] Base de Retenção
+> Para fins de retenção do imposto, o ==🔵Tomador== deverá considerar, no mínimo ==40%== do ==🔵preço do serviço como BC==.
+
+### § 9º - Percentual base de retenção
+
+- O imposto será calculado sobre a ==🟣diferença entre os valores cobrados, deduzidos das parcelas repassadas a profissionais e estabelecimentos credenciados==, para os subitens:
+	- 4.22 - ==🟣Planos de medicina de grupo ou individual== e convênios para prestação de assistência médica, hospitalar, odontológica e congêneres.
+	- 4.23 - ==🟣Outros planos de saúde que se cumpram através de serviços de terceiros contratados==, credenciados, cooperados ou apenas pagos pelo operador do plano mediante indicação do beneficiário.
+
 
 > [!important] Planos de Saúde
 > Contribuinte poderá optar pela **base de cálculo do ISSQN** como o preço do serviço, ==excluindo-se até 60%== deste valor, a título de **parcelas repassadas a profissionais e estabelecimentos credenciados**. (Art. 7º, § 10)
@@ -134,7 +84,7 @@ São **responsáveis** pelo crédito tributário do ISSQN:
 > - recorrência em **descumprimento de obrigação acessória**
 
 ---
-## Regime Especial para Autônomos
+## Art. 8º - Regime Especial para Autônomos
 
 - **Regime especial de tributação fixa** do ISSQN para os **profissionais autônomos**, ==regularmente inscritos no Cadastro Mobiliário Municipal==, e as **sociedades uniprofissionais**.
 

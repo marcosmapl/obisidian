@@ -38,11 +38,56 @@
 ---
 ## Níveis de Asseguração
 
-| **ASSEGURAÇÃO RAZOÁVEL**                                                                                                                                                                                                                          | **ASSEGURAÇÃO LIMITADA**                                                                                                                                                                                   |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A asseguração razoável é **alta**, mas ==não absoluta==                                                                                                                                                                                           | Os procedimentos executados em uma auditoria de asseguração limitada são **limitados em comparação** com os que são necessários para obter asseguração razoável, mas é esperado que o nível de asseguração |
-| A **conclusão** da auditoria é **expressa de forma positiva**                                                                                                                                                                                     | A **conclusão** da auditoria é **expressa de forma de negativa**                                                                                                                                           |
-| transmitindo que, na opinião do auditor, o objeto está ou não em conformidade em todos os aspectos relevantes, ou, quando for o caso, que a informação sobre o objeto fornece uma visão verdadeira e justa, de acordo com os critérios aplicáveis | a conclusão da auditoria afirma que, com base nos procedimentos executados, nada veio ao conhecimento do auditor para fazê-lo acreditar que o objeto não está em conformidade com os critérios aplicáveis. |
+| **CARACTERÍSTICA**                    | **ASSEGURAÇÃO RAZOÁVEL**                                 | **ASSEGURAÇÃO LIMITADA**                                 |
+| ------------------------------------- | -------------------------------------------------------- | -------------------------------------------------------- |
+| **NÍVEL DE SEGURANÇA**                | Elevado, mas não absoluto                                | Inferior ao da razoável, mas significativo               |
+| **RISCO DO TRABALHO**                 | Aceitavelmente baixa                                     | Aceitável, porém maior que na razoável                   |
+| **PROCEDIMENTOS**                     | Mais extensos e aprofundados                             | Menos extensos                                           |
+| **EVIDÊNCIAS**                        | Suficientes e apropriadas ao nível de segurança razoável | Suficientes e apropriadas ao nível de segurança limitada |
+| **FORMA DA CONCLUSÃO NÃO MODIFICADA** | ==🟢Positiva==                                           | ==🔴Negativa==                                           |
+| **EXEMPLO**                           | Auditoria de demonstrações contábeis                     | Revisão de demonstração contábeis                        |
+
+![[Pasted image 20261208113438.png]]
+
+### Forma de expressão da conclusão
+
+> [!note] ✅ **Asseguração razoável — forma positiva**
+> “Em nossa opinião, as demonstrações contábeis apresentam adequadamente, em todos os aspectos relevantes...”
+
+> [!tip] ❌ **Asseguração limitada — forma negativa**
+> “Com base nos procedimentos realizados, não chegou ao nosso conhecimento nenhum fato que nos leve a acreditar que as demonstrações contábeis não apresentam adequadamente...”
+
+---
+## Tipo de Opinião ou Conclusão
+
+![[Pasted image 20261208114824.png]]
+
+A determinação do tipo de opinião depende, principalmente, de três fatores:
+- Obtenção de ==🟣evidência suficiente e apropriada==;
+- ==🟣Relevância das distorções== identificadas ou possíveis;
+- ==🟣Generalização dos efeitos== ou possíveis efeitos das distorções.
+
+### Matriz de decisão do auditor
+
+| NATUREZA DO PROBLEMA                 | NÃO RELEVANTE                       | RELEVANTE + NÃO GENERALIZADA | RELEVANTE E GENERALIZADA |
+| ------------------------------------ | ----------------------------------- | ---------------------------- | ------------------------ |
+| EVIDÊNCIAS SUFICIENTES E APROPRIADAS | ==🟢Não Modificada (sem ressalva)== | ==🟠Com Ressalva==           | ==🔴Adversa==            |
+| NÃO OBTEVE EVIDÊNCIAS                | ==🟢Não Modificada (sem ressalva)== | ==🟠Com Ressalva==           | Abstenção                |
+
+### **Relevância determina a modificação. Generalização determina sua gravidade.**
+
+==🟢Não relevante==: Opinião não modificada.
+
+==🟠Relevante, mas não generalizado==: Com ressalva, independentemente da natureza do problema.
+
+**Relevante e generalizado + obteve evidências**: Opinião adversa — sabe que está errado.
+
+**Relevante e generalizado + não obteve evidências**: Abstenção — não consegue concluir.
+
+### Fluxograma de Decisão
+
+![[Pasted image 20261208115441.png]]
+
 
 ---
 ## Princípios de Auditoria do Setor Público
@@ -148,26 +193,3 @@
 
 **4.11.2 Monitorar as questões relatadas como relevantes =** O foco do monitoramento está em verificar se a entidade auditada deu tratamento adequado às questões levantas, incluindo quaisquer implicações mais amplas.
 
----
-## Tipo de Opinião do Auditor
-
-**Opinião de auditoria**
-
-→ **Não modificada**  
-✅ usada em asseguração razoável e limitada
-
-→ **Modificada**  
-⚠️ problema relevante
-
-1. **Qualificada / exceto por**  
-    → problema relevante, mas **não generalizado**
-2. **Adversa**  
-    → auditor tem evidência  
-    → distorção relevante e **generalizada**
-3. **Abstenção**  
-    → auditor não tem evidência suficiente  
-    → limitação/incerteza relevante e **generalizada**
-
-![[2516257-5cd0dd71-63dc-4ad7-8f97-cbef5b8f4bc6.png]]
-
-![[Pasted image 20261014223751.jpg]]
