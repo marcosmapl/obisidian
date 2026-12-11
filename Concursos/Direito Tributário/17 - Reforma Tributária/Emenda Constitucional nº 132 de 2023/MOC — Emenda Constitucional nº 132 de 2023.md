@@ -87,7 +87,7 @@ O sistema tributário nacional deve observar os princípios:
 - Cooperação
 - Defesa do Meio Ambiente
 
-> STJ CO DE ME AM
+> STJ CO DEF ME AMB
 
 ---
 ## Atenuação de Efeitos Regressivos - Art. 145. § 4º

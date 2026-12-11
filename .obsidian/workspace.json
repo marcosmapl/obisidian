@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Discursivas/Orientações Gerais.md",
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Orientações Gerais"
+              "title": "MOC — Emenda Constitucional nº 132 de 2023"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 360.5
+    "width": 360.5,
+    "collapsed": true
   },
   "right": {
     "id": "3f0199eed23fed12",
@@ -99,7 +100,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Discursivas/Orientações Gerais.md",
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -141,17 +142,61 @@
             "id": "42e295bf70a99aaa",
             "type": "leaf",
             "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nova aba"
+            }
+          },
+          {
+            "id": "dcb9b6c0228edda5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "576d95722f8f67fe",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "ce414a7068c52fc0",
+            "type": "leaf",
+            "state": {
               "type": "graph-analysis",
               "state": {},
               "icon": "GA-ICON",
               "title": "Graph Analysis"
             }
           }
-        ]
+        ],
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 343.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -167,9 +212,9 @@
   },
   "active": "6aec7533726ffb6b",
   "lastOpenFiles": [
+    "Concursos/Discursivas/Orientações Gerais.md",
     "Concursos/Economia/10 - Política Fiscal e Monetária/MOC — Política Fiscal e Monetária.md",
     "Concursos/Economia/10 - Política Fiscal e Monetária/Política Monetária.md",
-    "Concursos/Discursivas/Orientações Gerais.md",
     "Características Essenciais.md",
     "Concursos/Discursivas/Discursivas.md",
     "Concursos/Discursivas/Peça Prática 01 - Clínica Pediátrica Pequenos Curumins LTDA (Direito Tributário).md",
