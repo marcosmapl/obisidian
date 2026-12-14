@@ -25,8 +25,8 @@ updated: 2026-06-21T11:25:00
 > $$
 
 > [!note] Coeficientes
-> - a: **quantidade mínima de oferta** (quando o preço é zero).
-> - b: **inclinação da curva de oferta**.
+> - a: quantidade mínima de oferta (quando o preço é zero).
+> - b: inclinação da ==🟢curva de oferta==.
 
 > [!tip] A quantidade ofertada é função do preço da oferta.
 
@@ -35,9 +35,8 @@ updated: 2026-06-21T11:25:00
 ---
 ## Fatores que afetam a Oferta
 
-- **Custos**
-- **Tecnologia**
-- **Preço de outros bens**
-- **Expectativas**
-- **Tamanho do mercado**
+### Exógenos
 
+- Surgimento de Novas Tecnologias
+- Mudança no Custo dos Insumos
+- Pragas e Catástrofes Naturais

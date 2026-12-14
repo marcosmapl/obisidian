@@ -8,12 +8,19 @@ updated: 2026-06-18T16:25:00
 > [!note] EC 132/2023
 > Determina que o IBS e CBS fossem **criados por LC nacional única**, garantindo **uniformidade na tributação sobre consumo**.
 
+- Instituição por ==🟠Lei Complementar==
+
 > [!note] LC 214/2025
 > Instituiu o **IBS (Imposto sobre Bens e Serviços)**, a **CBS (Contribuição Social sobre Bens e Serviços)** e o **IS (Imposto Seletivo)**.
 
 **Competência Compartilhada (IBS):** O IBS (Art. 156-A) possui competência **compartilhada** entre Estados, Distrito Federal e Municípios.
 
 **IVA Dual:** Temos o IBS (Estados/Municípios) e a CBS (União), que formam o modelo de Imposto sobre Valor Agregado dual.
+
+---
+## Princípio da Neutralidade
+
+- Regido pelo ==🔵Princípio da Neutralidade==
 
 ---
 ## Incidência
@@ -50,8 +57,12 @@ O IBS e a CBS não incidem sobre:
 - **Transferências de recursos públicos e demais bens públicos para organizações da sociedade civil sem fins lucrativos**
 - **Destinação de recursos por sociedade cooperativa** para os fundos previstos em lei e reversão dos recursos dessas reservas
 - **Repasses da cooperativa para os seus associados** e distribuição em dinheiro das sobras apuradas em demonstração de resultado
+- **Comunicação Gratuita**: Não incide sobre radiodifusão sonora e de sons e imagens de recepção livre e gratuita (TV e rádio aberta).
 
-**Comunicação Gratuita**: Não incide sobre radiodifusão sonora e de sons e imagens de recepção livre e gratuita (TV e rádio aberta).
+---
+## Importação e Exportação
+
+- ==🟢Incidirá sobre a Importação== e ==🔴não incidirá sobre Exportação==.
 
 ---
 ## Imunidades
@@ -81,15 +92,6 @@ O IBS é um imposto **plurifásico** e segue o método de débitos e créditos (
 - **Exportações:** Embora imunes, é assegurada a **manutenção e o aproveitamento dos créditos** das etapas anteriores ao exportador
 
 ---
-## Efeito da Isenção e Imunidade no Crédito
-
-Como regra geral, se uma operação é isenta ou imune:
-
-1. **Não gera crédito** para as etapas seguintes.
-2. Acarreta a **anulação do crédito** das etapas anteriores.
-3. **Ressalva:** A Lei Complementar pode autorizar a manutenção do crédito em casos de imunidade.
-
----
 ## Fato Gerador
 
 | Situação                                                                                                                      | Momento do Fato Gerador                                                                             |
@@ -104,4 +106,78 @@ Como regra geral, se uma operação é isenta ou imune:
 | Aquisição de bens e serviços pela Administração Pública (exceto as efetuadas de forma presencial e com dispensa de licitação) | No momento do **pagamento**                                                                         |
 | Execução continuada ou fracionada sem momento claro de entrega                                                                | Quando o **pagamento se torna devido ou quando o pagamento for realizado** (o que ocorrer primeiro) |
 | Demais serviços                                                                                                               | No **término do fornecimento**                                                                      |
+
+---
+## Base de Cálculo
+
+Não integrará a própria Base de Cálculo e nem a dos impostos:
+- IS (art. 153, VIII)
+- Contribuição Previdenciária sobre a Receita Bruta (CPRB) (art. 195, I, "b")
+- Contribuição do Importador (art. 195, IV)
+- CBS (art. 195, V)
+- PIS (art. 239)
+
+---
+## Alíquota
+
+- Cada Ente Federativo fixará sua ==🔵Alíquota Própria== por ==🟠Lei Específica==
+	- Será a mesma para todas as operações com bens materiais ou imateriais, inclusive direitos, ou com serviços
+	- Ressalvadas as hipóteses previstas na constituição
+- Alíquota de Referência fixada por ==🔵Resolução do Senado Federal==
+- Estados, DF e os Municípios ==🟣poderão vincular suas alíquotas== à ==🔵Alíquota de Referência==
+- Será cobrado pelo ==🟣somatório as alíquotas do Estado e do Município de destino==.
+- Qualquer alteração na legislação que reduza/eleve a arrecadação do imposto:
+	- Compensada pela elevação/redução, pelo Senado Federal, das Alíquotas de Referência
+	- Projeto de Lei Complementar em tramitação no Congresso Nacional deve estar acompanhado de ==🔵Estimativa de Impacto==
+
+---
+## Regimes Específicos
+
+§ 6º Lei complementar disporá sobre regimes específicos de tributação para:
+
+### Combustíveis e Lubrificantes
+
+- Imposto incidirá um única vez:
+- ==🟠Alíquotas uniformes em todo território nacional==, específicas por unidade de medida e diferenciadas por produto;
+- ==🔴VEDADA== a apropriação de créditos nas ==🟠aquisições destinadas a distribuição, comercialização ou revenda==;
+
+### Serviços financeiros, Bens Imóveis, Planos de Assistência à Saúde e Concursos de Prognósticos
+
+### Sociedades Cooperativas
+
+- Será optativo
+- Imposto poderá não incidir sobre as operações realizadas entre a sociedade cooperativa e seus associados, entre estes e aquela e pelas sociedades cooperativas entre si
+- Regime de aproveitamento de crédito
+
+### Serviços de Hotelaria
+
+### Parques de Diversão/Temáticos
+
+### Agências de Viagens/Turismo
+
+### Bares e Restaurantes
+
+### Atividades esportiva de Sociedade Anônima do Futebol
+
+### Aviação Regional
+
+### Serviços de Transporte Coletivo de Passageiros
+
+- Rodoviário Intermunicipal e Interestadual
+- Ferroviário
+- Hidroviário
+
+---
+## Isenção e a Imunidade
+
+- ==🔴NÃO implicarão== ==🟠crédito para compensação nas operações seguintes==
+- Acarretarão a ==🔴Anulação== do ==🟠Crédito relativo às operações anteriores==, ==🟣salvo, na hipótese da Imunidade==
+
+---
+## Incentivo e Benefício Fiscal
+
+- ==🔴NÃO== será objeto de ==🔵Incentivo e Benefícios Fiscais== ou de ==🔵Regimes Específicos/Diferenciados/Favorecidos==
+
+
+
 

@@ -43,24 +43,30 @@ A curva da demanda é a **demonstração gráfica** de qual **quantidade os cons
 > $$
 
 > [!note] Coeficientes
-> - **a**: **quantidade máxima que os consumidores** estariam dispostos a adquirir (quando o preço é zero)
-> - **b**: coeficiente de **inclinação da curva**.
+> - a: quantidade máxima que os consumidores estariam dispostos a adquirir (quando o preço é zero)
+> - b: coeficiente de inclinação da curva (sensibilidade).
 
 > [!tip] A quantidade demandada é função do preço.
 
 ---
 ## Fatores que Afetam a Demanda
 
-### Preço
+### Endógenos
 
-- Variável **endógena**
-- Deslocamento ocorre **na curva** ou **sobre a cuva**
+#### Preço
+
+- Deslocamento ==🟠ao longo da curva==
 
 ![[Pasted image 20260612111805.png]]
 
-### Renda
+#### Quantidade
 
-- Variável **exógena**
-- Deslocamento **da curva**
+### Exógenos
+
+#### Renda
+
+- Deslocamento ==🟠da curva==
 
 ![[Pasted image 20260612111821.png]]
+
+#### Bens Substitutos

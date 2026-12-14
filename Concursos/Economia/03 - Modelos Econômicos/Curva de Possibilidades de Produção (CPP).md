@@ -10,19 +10,66 @@ updated: 2026-05-28T23:30:00
 
 > [!tip] Também chamado fronteira de possibilidade de produção (FPP)
 
-![[Pasted image 20260528232515.png]]
+---
+## Representação Gráfica da FPP
+
+![[Pasted image 20261213173454.png]]
+
+### Eficiência
+
+| Localização         | Interpretação econômica                                                    |
+| ------------------- | -------------------------------------------------------------------------- |
+| ==🟢Sobre a FPP==   | Plena utilização eficiente dos recursos produtivos.                        |
+| ==🟠Dentro da FPP== | Ociosidade ou utilização ineficiente dos recursos produtivos.              |
+| ==🔴Fora da FPP==   | Produção impossível com os recursos e a tecnologia atualmente disponíveis. |
 
 ---
-## Eficiência
+## FPP côncava em relação à origem
 
-- **Sobre a curva (A e B):** Eficiência produtiva (pleno emprego dos fatores).
-- **Abaixo da curva (D):** Ineficiência (desemprego ou recursos ociosos).
-- **Acima da curva (C):** Inatingível no curto prazo com os recursos disponíveis.
+Uma FPP côncava em relação à origem indica que a economia apresenta ==🟠custos de oportunidade crescentes==.
 
-**🚨 Pegadinha:** A CPP é **côncava** (arredondada para fora) devido ao **Princípio da Especialização** dos fatores, e não apenas pela escassez de recursos
+Isso significa que, à medida que a economia aumenta a produção de alimentos, precisa renunciar a quantidades cada vez maiores de serviços para produzir unidades adicionais de alimentos.
+
+Isso ocorre porque os fatores de produção:
+- Não são perfeitamente substituíveis;
+- Não são igualmente produtivos em todas as atividades;
+- Apresentam diferentes graus de especialização.
+
+### **Exemplo prático**
+
+Imagine uma economia que possui agricultores, médicos, advogados, engenheiros e profissionais de tecnologia.
+
+Inicialmente, para aumentar a produção de alimentos, a economia pode transferir trabalhadores relativamente aptos à atividade agrícola que estavam empregados no setor de serviços.
+
+Entretanto, conforme aumenta a produção de alimentos, será necessário transferir profissionais cada vez mais especializados na prestação de serviços e menos produtivos na agricultura.
+
+Consequentemente, o sacrifício de serviços será cada vez maior.
 
 ---
-## Fatores de Deslocamento
+## Comparação entre os formatos da FPP
+
+![[Pasted image 20261213173946.png]]
+
+
+| Formato | Custo de Oportunidade |
+| ------- | --------------------- |
+| Côncava | ==🟢Crescentes==      |
+| Linear  | Constantes            |
+| Convexa | ==🔴Decrescentes==    |
+
+---
+## Deslocamento da FPP
+
+![[Pasted image 20261213174134.png]]
+
+### Deslocamento sobre a curva FFP
+
+- Realocação dos recursos existentes para um novo ponto de equilíbrio ótimo, sobre a curva FPP.
+
+### Deslocamento da curva FPP
+
+- Alteração da capacidade produtiva
+#### Fatores de Deslocamento
 
 - ↗️: Melhora na **tecnologia**, **legislação**, **eficiência do uso dos fatores produtivos** dentre outros.
 - ↙️: Piora na ==tecnologia==, ==restrições legais==, ==ineficiência do uso dos fatores produtivos==, ==guerras== ou ==desastres==

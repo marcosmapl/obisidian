@@ -16,5 +16,5 @@ updated: 2026-05-28T23:30:00
 
 ### 03. [[Oferta]]
 
-### 04. [[Preço e Quantidade de Equilíbrio]]
+### 04. [[Equilíbrio de Mercado (Oferta e Demanda)]]
 

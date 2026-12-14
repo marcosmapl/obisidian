@@ -8,10 +8,8 @@ updated: 2026-06-21T11:05:00
 ## Conceito
 
 > [!note] Equilíbrio de Mercado
-> Existe um princípio que afirma que **os mercados se movem em direção ao equilíbrio**.
+> O equilíbrio de mercado ocorre quando a ==🟠quantidade demandada pelos consumidores é igual à quantidade ofertada pelos produtores==, determinando o preço e a quantidade de equilíbrio.
 
-
-![[Pasted image 20260621120558.png]]
 
 No exemplo:
 - **Pe**: É o preço de equilíbrio (R$ 4.000,00)

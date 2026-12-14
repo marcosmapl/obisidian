@@ -125,7 +125,7 @@ O inciso I determina que, ==🟠enquanto a empresa recolher IBS e CBS por meio d
 
 ![[Pasted image 20261118111132.png]]
 
-### Inciso II — O comprador pode aproveitar créditos
+### Inciso II — O comprador (não optante pelo SN) pode aproveitar créditos
 
 Embora a empresa vendedora optante pelo Simples Nacional ==🔴não possa aproveitar créditos==, seu ==🔵cliente==, ==🟠quando sujeito ao regime regular do IBS e da CBS==, ==🟢poderá apropriar créditos em relação à compra==.
 
@@ -157,18 +157,18 @@ A EC nº 132/2023 ampliou as ==🔵finalidades== dessa contribuição:
 Observando os princípios da ==🔵Legalidade==, ==🔵Irretroatividade==, ==🔵Anterioridade Anual e Nonagesimal==.
 
 ---
-## Regras Observadas - Art. 149-B
+## Regras Comuns ao IBS/CBS - Art. 149-B
 
 ### Base Legal Comum
 
 IBS e CBS observarão as mesmas regras em relação a:
 - ==🟣FG== - Fatos Geradores
 - ==🟣BC== - Base de Cálculo
-- Hipóteses de Não Incidência
-- Sujeitos Passivos
-- Imunidades
-- Regimes Específicos
-- Regras de Não Cumulatividade e de Creditamento
+- Hipóteses de ==🟠Não Incidência==
+- ==🔵Sujeitos Passivos==
+- ==🟠Imunidades==
+- ==🟠Regimes Específicos==
+- Regras de ==🟠Não Cumulatividade== e de ==🟠Creditamento==
 
 ### Imunidades Constitucionais
 
@@ -202,15 +202,28 @@ Quando vinculados a suas ==🟣finalidades essenciais ou delas decorrentes==, é
 - [[Imposto Seletivo (IS)]]
 
 ---
-## ITCMD 
+## ITCMD - Art. 155
+
+### Local devido
 
 Compete ao Estado onde era ==🟣domiciliado o de cujus== ou tiver ==🟣domicílio o doador==, ou ao ==🟣DF==, quando relativo:
 - ==🔵Bens Móveis==
 - ==🔵Títulos==
 - ==🔵Créditos==
 
-==🟠Progressivo== em razão do ==🟣Valor do Quinhão, do Legado ou da Doaçã==o
+### Progressividade
 
+==🟠Progressivo== em razão do ==🟣Valor do Quinhão, do Legado ou da Doação==
+
+### Não incidência
+
+- ==🟣Transmissões e as doações== para ==🔵Instituições sem fins lucrativos==, com finalidade de relevância ==🟠pública== e ==🟠social==
+- ==🔵Organizações Assistenciais e Beneficentes== de ==🔵Entidades Religiosas e Institutos Científicos e Tecnológicos==
+
+---
+## IBS - Art. 156-A
+
+- [[Imposto sobre Bens e Serviços (IBS)]]
 
 ---
 ## Competências Administração Fiscal
@@ -233,7 +246,6 @@ Compete ao Estado onde era ==🟣domiciliado o de cujus== ou tiver ==🟣domicí
 2. Quem **coordena** a fiscalização e cobrança → Comitê Gestor
 3. Quem **arrecada e distribui** o imposto → Comitê Gestor
 
----
 
 ---
 ## IPVA e ITCMD
@@ -290,20 +302,52 @@ Compete ao Estado onde era ==🟣domiciliado o de cujus== ou tiver ==🟣domicí
 > VIII - **as hipóteses de devolução do imposto a pessoas físicas, inclusive os limites e os beneficiários, com o objetivo de reduzir as desigualdades de renda**;
  
 ---
-## Distribuição da Arrecadação do IBS aos Municípios
+## Distribuição da Arrecadação dos Impostos
 
-> [!note] Art. 158. Pertencem aos Municípios:
-> IV - **25% (vinte e cinco por cento)**: do produto da arrecadação do imposto previsto no art. 156-A distribuída aos Estados.
-> 
-> § 2º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "b", serão creditadas conforme os seguintes critérios:
-> - I - **80% (oitenta por cento**) na **proporção da população**;
-> - II - **10% (dez por cento)** com base em **indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade**, considerado o nível socioeconômico dos educandos, de acordo com o que dispuser **lei estadual**;
-> - III - **5% (cinco por cento)** com base em **indicadores de preservação ambiental**, de acordo com o que dispuser **lei estadual**;
-> - IV - **5% (cinco por cento) em montantes iguais** para todos os Municípios do Estado.
+### IPVA
 
-> [!note] Art. 158. Pertencem aos Municípios:
+> [!note] Imposto sobre a Propriedade de Veículos Automotores
+> Art. 158. Pertencem aos Municípios:
 > (…)
 > III - **50%** (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de **veículos automotores** **LICENCIADOS** em seus territórios e, **em relação a veículos aquáticos e aéreos, cujos proprietários sejam** **DOMICILIADOS** em seus territórios;
+
+### ICMS
+
+> [!note] Imposto sobre Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação
+> Art. 158. Pertencem aos ==🔵Municípios==:
+> IV - ==🟠25% (vinte e cinco por cento)==:
+> - a) do produto da arrecadação do imposto do Estado sobre ==🟣operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação==;
+> 
+> § 2º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "b", serão creditadas conforme os seguintes critérios:
+> - I - ==🟠65% (sessenta e cinco por cento)==, no mínimo, na ==🟣proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços==, realizadas em seus territórios
+> - II - até ==🟠35% (trinta e cinco por cento)== , de acordo com o que dispuser ==🟣lei estadual==, observada, obrigatoriamente, a distribuição de, no mínimo, ==🟣10 (dez) pontos percentuais com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade==, considerado o nível socioeconômico dos educandos.
+
+### IBS
+
+> [!note] Imposto sobre Bens e Serviços
+> Art. 158. Pertencem aos ==🔵Municípios==:
+> IV - ==🟠25% (vinte e cinco por cento)==: 
+> b) do produto da arrecadação do ==🟣imposto previsto no art. 156-A== distribuída aos Estados.
+> 
+> § 2º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "b", serão creditadas conforme os seguintes critérios:
+> - I - ==🟠80% (oitenta por cento)== na ==🟣proporção da população==;
+> - II - ==🟠10% (dez por cento)== com base em indicadores de melhoria nos resultados de ==🟣aprendizagem e de aumento da equidade==, considerado o nível socioeconômico dos educandos, de acordo com o que dispuser **lei estadual**;
+> - III - ==🟠5% (cinco por cento)== com base em indicadores de ==🟣preservação ambiental==, de acordo com o que dispuser ==🟣lei estadual==;
+> - IV - ==🟠5% (cinco por cento)== em ==🟣montantes iguais para todos os Municípios== do Estado.
+
+### IS
+
+> [!note] Imposto Seletivo
+> Art. 159. A União entregará: (Vide Emenda Constitucional nº 55, de 2007)
+> I - do produto da arrecadação dos IR, IPI e IS, 50% (cinquenta por cento), da seguinte forma:
+> - a) ==🟠21,5% (vinte e um inteiros e cinco décimos por cento)== ao ==🔵Fundo de Participação dos Estados e do Distrito Federal==;
+> - b) ==🟠22,5% (vinte e dois inteiros e cinco décimos por cento)== ao ==🔵Fundo de Participação dos Municípios==;
+> - c) ==🟠3% (três por cento==), para aplicação em ==🔵programas de financiamento ao setor produtivo das Regiões Norte, Nordeste e Centro-Oeste==, através de suas instituições financeiras de caráter regional, de acordo com os planos regionais de desenvolvimento, ficando assegurada ao semi-árido do Nordeste a metade dos recursos destinados à Região, na forma que a lei estabelecer;
+> - d) ==🟠1% (um por cento)== ao ==🔵Fundo de Participação dos Municípios==, que será entregue no ==🟠primeiro decêndio do mês de dezembro== de cada ano;
+> - e) ==🟠1% (um por cento)== ao ==🔵Fundo de Participação dos Municípios==, que será entregue no ==🟠primeiro decêndio do mês de julho== de cada ano;
+> - f) ==🟠1% (um por cento)== ao ==🔵Fundo de Participação dos Municípios==, que será entregue no ==🟠primeiro decêndio do mês de setembro== de cada ano;
+
+
 
 > [!note] Art. 159-A
 > § 2º Na aplicação dos recursos de que trata o caput, os Estados e o Distrito Federal priorizarão projetos que prevejam ações de **sustentabilidade ambiental** e **redução das emissões de carbono**.
