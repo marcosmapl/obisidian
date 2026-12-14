@@ -29,7 +29,7 @@ $$ E_{rd} = \frac{ \% \Delta Q }{ \% \Delta R  } $$
 ---
 ## Tópicos Relacionados
 
-- [[Elasticidade - Cruzada]]
+- [[Elasticidade - Preço Cruzada]]
 - [[Elasticidade - Preço da Demanda]]
 - [[Elasticidade - Preço da Oferta]]
 

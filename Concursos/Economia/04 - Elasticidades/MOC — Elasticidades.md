@@ -6,7 +6,8 @@ updated: 2026-07-20T15:55:00
 ---
 
 >[!note] Elasticidade
->É uma medida da **sensibilidade** dos **produtores** e **consumidores** às **mudanças do mercado**. Representada pela **variação percentual em uma variável que resulta do aumento de 1% na outra**.
+>É uma medida da ==🔵sensibilidade== dos produtores e consumidores às mudanças do mercado. 
+>Representada pela ==🔵variação percentual== em uma variável que resulta do aumento de 1% na outra.
 
 ## Índice
 
@@ -14,7 +15,7 @@ updated: 2026-07-20T15:55:00
 
 ### 02. [[Elasticidade - Renda da Demanda]]
 
-### 03. [[Elasticidade - Cruzada]]
+### 03. [[Elasticidade - Preço Cruzada]]
 
 ### 04. [[Elasticidade - Preço da Oferta]]
 

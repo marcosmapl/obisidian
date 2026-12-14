@@ -13,7 +13,8 @@ updated: 2026-06-21T11:15:00
 > [!tip] **Bens Substitutos:** Preço de Y ↑ → Demanda de X ↑
 
 Exemplos:
-- **Etanol** e **Gasolina**
+- Etanol e Gasolina
+- Coca-cola e Pepsi
 
 ### Efeito na Curva de Demanda
 

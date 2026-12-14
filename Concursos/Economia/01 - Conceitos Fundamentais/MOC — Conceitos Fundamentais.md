@@ -20,12 +20,12 @@ updated: 2026-05-28T22:20:00
 
 ### Quanto à Renda
 
-- [[Bem Normal]]: **Renda ↑** → **Demanda ↑** (Elasticidade-renda **positiva**)
-- [[Bem Inferior]]: **Renda ↑** → ==Demanda ↓== (Elasticidade-renda ==negativa==)
-- [[Bem de Giffen]]: Caso especial de bem inferior onde a **demanda aumenta quando o preço aumenta** (==exceção à Lei da Demanda==).
+- [[Bem Normal]]: ==🟢Renda ↑== → ==🟢Demanda ↑== (Elasticidade-renda ==🟢positiva==)
+- [[Bem Inferior]]: ==🟢Renda ↑== → ==🔴Demanda ↓== (Elasticidade-renda ==🔴negativa==)
 
 ### Quando a Variação nos Preços
 
-- [[Bem Substituto]]: **Preço de Y ↑** → **Demanda de X ↑** (Ex: Coca e Pepsi). Elasticidade **positiva**.
-- [[Bem Complementar]]: **Preço de Y ↑** → ==Demanda de X ↓== (Ex: Carro e Gasolina). Elasticidade ==negativa==
+- [[Bem de Giffen]]: Caso especial, ==🟢Preço de X ↑== → ==🟢Demanda de X ↑== (==🔴exceção à Lei da Demanda==).
+- [[Bem Substituto]]: ==🟢Preço de X ↑==  → ==🟢Demanda de Y ↑== (Ex: Coca e Pepsi). Elasticidade ==🟢positiva==.
+- [[Bem Complementar]]: ==🟢Preço de X ↑==  → ==🔴Demanda de Y ↓== (Ex: Carro e Gasolina). Elasticidade ==🔴negativa==
 

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Economia/03 - Modelos Econômicos/Oferta.md",
+                "file": "Concursos/Auditoria/07 - Procedimentos de Auditoria/MOC — Procedimentos de Auditoria.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Oferta"
+              "title": "MOC — Procedimentos de Auditoria"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Economia/03 - Modelos Econômicos/Oferta.md",
+                "file": "Concursos/Auditoria/07 - Procedimentos de Auditoria/MOC — Procedimentos de Auditoria.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -138,50 +138,7 @@
             }
           },
           {
-            "id": "42e295bf70a99aaa",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
-            }
-          },
-          {
-            "id": "dcb9b6c0228edda5",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "Links inversos"
-            }
-          },
-          {
-            "id": "576d95722f8f67fe",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "Links de saída"
-            }
-          },
-          {
-            "id": "ce414a7068c52fc0",
+            "id": "15d0e7602e945479",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -210,6 +167,26 @@
   },
   "active": "6aec7533726ffb6b",
   "lastOpenFiles": [
+    "Concursos/Economia/04 - Elasticidades/Elasticidade - Renda da Demanda.md",
+    "Concursos/Economia/04 - Elasticidades/Elasticidade - Preço Cruzada.md",
+    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Normal.md",
+    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Inferior.md",
+    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Substituto.md",
+    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Complementar.md",
+    "Concursos/Economia/04 - Elasticidades/Elasticidade - Preço da Demanda.md",
+    "Concursos/Economia/01 - Conceitos Fundamentais/Bem de Giffen.md",
+    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Essencial.md",
+    "Concursos/Economia/01 - Conceitos Fundamentais/MOC — Conceitos Fundamentais.md",
+    "Concursos/Economia/03 - Modelos Econômicos/MOC — Modelos Econômicos.md",
+    "Concursos/Economia/01 - Conceitos Fundamentais/Problema Econômico Fundamental.md",
+    "Media/Pasted image 20261214151539.jpg",
+    "Media/Pasted image 20261214145451.png",
+    "Media/Pasted image 20261214145419.png",
+    "Media/Pasted image 20261214145336.png",
+    "Media/Pasted image 20261214144701.png",
+    "Media/Pasted image 20261214144140.png",
+    "Concursos/Economia/04 - Elasticidades/MOC — Elasticidades.md",
+    "Concursos/Economia/03 - Modelos Econômicos/Oferta.md",
     "Concursos/Economia/03 - Modelos Econômicos/Demanda.md",
     "Concursos/Economia/03 - Modelos Econômicos/Equilíbrio de Mercado (Oferta e Demanda).md",
     "Concursos/Economia/03 - Modelos Econômicos/Curva de Possibilidades de Produção (CPP).md",
@@ -225,17 +202,10 @@
     "Concursos/Discursivas/Discursivas.md",
     "Concursos/Discursivas/Peça Prática 01 - Clínica Pediátrica Pequenos Curumins LTDA (Direito Tributário).md",
     "Media/Pasted image 20261208115441.png",
-    "Media/Pasted image 20261208114824.png",
-    "Media/Pasted image 20261208113438.png",
     "Concursos/Direito Tributário/01 - Conceitos Fundamentais/MOC — Conceitos Fundamentais.md",
     "Concursos/Discursivas",
-    "Concursos/Direito Tributário/00 - Código Tributário Nacional/MOC — Código Tributário Nacional.md",
     "Concursos/Direito Tributário/00 - Código Tributário Nacional",
-    "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro/MOC — Jurisdição e Controle Aduaneiro.md",
-    "Concursos/Legislação Aduaneira/MOC — Legislação Aduaneira.md",
     "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro",
-    "Concursos/Direito Tributário/MOC — Direito Tributário.md",
-    "Concursos/Estatística/Estatística.md",
     "Concursos/Legislação Aduaneira"
   ]
 }

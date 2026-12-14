@@ -23,6 +23,6 @@ $$ E_{po} = \frac{ \% \Delta Q_o }{ \% \Delta P } $$
 ---
 ## Tópicos Relacionados
 
-- [[Elasticidade - Cruzada]]
+- [[Elasticidade - Preço Cruzada]]
 - [[Elasticidade - Preço da Demanda]]
 - [[Elasticidade - Renda da Demanda]]

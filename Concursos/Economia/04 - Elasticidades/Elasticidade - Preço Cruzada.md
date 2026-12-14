@@ -18,11 +18,11 @@ updated: 2026-07-20T16:40:00
 
 $$ E_{pcd} = \frac{ \% \Delta Q_a }{ \% \Delta P_b } $$
 
-| Valor da Epcd | Tipo de Bem             | Elasticidade   | Exemplo              |
-| ------------- | ----------------------- | -------------- | -------------------- |
-| Epcd > 0      | Bens **substitutos**    | **Elástica**   | Coca-cola e Pepsi    |
-| Epcd = 0      | Bens **independentes**  | **Nula**       | -                    |
-| Epcd < 0      | Bens **complementares** | **Inelástica** | Automóvel e Gasolina |
+| **Valor da Epcd** | **Tipo de Bem**     | **Relação** | **Elasticidade** | **Exemplo**          |
+| ----------------- | ------------------- | ----------- | ---------------- | -------------------- |
+| ==🟢Epcd > 0==    | Bens substitutos    | ⬆️Pa x ⬆️Qb | Elástica         | Coca-cola e Pepsi    |
+| ==🔵Epcd = 0==    | Bens independentes  | -           | -                | -                    |
+| ==🔴Epcd < 0==    | Bens complementares | ⬆️Pa x ⬇️Qb | Inelástica       | Automóvel e Gasolina |
  
 ---
 ## Tópicos Relacionados

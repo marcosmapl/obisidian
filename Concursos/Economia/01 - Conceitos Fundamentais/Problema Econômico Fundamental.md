@@ -15,7 +15,7 @@ updated: 2026-05-28T22:25:00
 - Para quem produzir?
 - Quanto produzir?
 
-![[Pasted image 20260528222252.png]]
+![[Pasted image 20261214151539.jpg]]
 
 ---
 ## Sistemas Econômicos

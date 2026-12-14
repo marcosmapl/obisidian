@@ -13,9 +13,10 @@ updated: 2026-06-21T11:10:00
 > [!tip] **Bens Complementares:** Preço de Y ↑ → Demanda de X ↓
 
 Exemplos:
-- **Arroz** e **Feijão**
-- **Pão** e  **Manteiga**
-- **Café** e **Leite**
+- Arroz e Feijão
+- Pão e  Manteiga
+- Café e Leite
+- Presunto e Mussarela
 
 ### Efeito na Curva de Demanda
 
