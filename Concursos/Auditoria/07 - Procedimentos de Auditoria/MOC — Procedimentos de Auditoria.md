@@ -17,17 +17,10 @@ updated: 2026-01-10T08:45:00
 - [[Testes em Áreas Específicas das Demonstrações Contábeis]]
 
 ---
-## Procedimentos de Auditoria Externa
+## Procedimentos de Auditoria
 
-![[Pasted image 20260110092257.png]]
+### [[Procedimentos de Avaliação de Risco]]
 
-- [[Procedimentos de Avaliação de Risco]]
-- [[Teste de Controle]]
-
----
-## Procedimentos de Auditoria Interna
-
-![[Pasted image 20260110092327.png]]
 
 - [[Procedimento de Confirmação Externa]]
 - [[Procedimento de Indagação]]

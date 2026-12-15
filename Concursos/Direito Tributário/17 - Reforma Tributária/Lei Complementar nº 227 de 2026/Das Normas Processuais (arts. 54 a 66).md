@@ -4,11 +4,11 @@
 
 _Art. 54 a 66 da LC 227/26_
 
-O contencioso tributário é comumente associado apenas ao auto de infração, porém a LC 227/26 amplia esse escopo. Dessa forma, o processo administrativo do IBS abrange:
+O ==🔵processo administrativo do IBS== abrange:
 
-- **Lançamento de ofício** (auto de infração);
-- Penalidades por descumprimento ou atraso de **obrigações acessórias**;
-- Indeferimento de pedido de **restituição** ou **ressarcimento;**
+- ==🔵Lançamento de ofício== (auto de infração);
+- ==🔵Penalidades== por descumprimento ou atraso de obrigações acessórias;
+- ==🔴Indeferimento== de ==🔵pedido de restituição ou ressarcimento==;
 - Outros casos previstos no regulamento.
 
 ⚠️ O PAT da CBS continua regido, majoritariamente, pelo Decreto 70.235/72. Entretanto, na LC 214/2025 há previsão de **convênios** para fiscalização e julgamento conjunto em processos de **pequeno valor**.
@@ -18,7 +18,6 @@ O contencioso tributário é comumente associado apenas ao auto de infração, p
 _Art. 55 da LC 227/25_
 
 O art. 55 apresenta um extenso rol de princípios. Entretanto, mais importante do que decorá-los é compreender a lógica que orienta o sistema.
-
 
 | Grupo                                                                      | Princípios                                                                    |
 | -------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
@@ -36,12 +35,12 @@ As regras que disciplinam a forma dos atos e termos processuais visam modernizar
 
 Além disso, adotam o **formalismo moderado**, priorizando a finalidade do ato em vez de exigências formais excessivas, e estabelecem o padrão digital, sob gestão do CGIBS, para garantir maior **celeridade** e **segurança** jurídica.
 
-| REGRA                       | DETALHAMENTO                                                                                                                                                                                                                                                                                        |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Forma livre**             | - Os atos **independem de forma determinada**, salvo exigência legal expressa;<br>- Se praticados de outro modo, serão válidos se **atingirem a finalidade**.                                                                                                                                       |
-| **Processo eletrônico**     | - Formação, tramitação e julgamento em **sistema eletrônico** do CGIBS;<br>- **Documentos digitalizados** pela administração tributária têm o **mesmo valor probante dos originais físicos**;<br>- Documentos eletrônicos com garantia de **autoria** e **integridade** são considerados originais. |
-| **Capacidade Postulatória** | - Diferentemente do processo judicial, ==não é obrigatória a presença de advogado==. <br>- O próprio contribuinte pode **atuar diretamente** ou nomear qualquer **procurador,** sem exigência de formação específica.                                                                               |
-| **Garantias**               | - Devido processo legal;<br>- Contraditório e ampla defesa (por escrito);<br>- Possibilidade de sustentação oral.                                                                                                                                                                                   |
+| REGRA                       | DETALHAMENTO                                                                                                                                                                                                                                                                                          |
+| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Forma livre**             | - Os atos **independem de forma determinada**, salvo exigência legal expressa;<br>- Se praticados de outro modo, serão válidos se **atingirem a finalidade**.                                                                                                                                         |
+| **Processo eletrônico**     | - Formação, tramitação e julgamento em ==🔵sistema eletrônico== do CGIBS;<br>- **Documentos digitalizados** pela administração tributária têm o **mesmo valor probante dos originais físicos**;<br>- Documentos eletrônicos com garantia de **autoria** e **integridade** são considerados originais. |
+| **Capacidade Postulatória** | - Diferentemente do processo judicial, ==não é obrigatória a presença de advogado==. <br>- O próprio contribuinte pode **atuar diretamente** ou nomear qualquer **procurador,** sem exigência de formação específica.                                                                                 |
+| **Garantias**               | - Devido processo legal;<br>- Contraditório e ampla defesa (por escrito);<br>- Possibilidade de sustentação oral.                                                                                                                                                                                     |
 
 💡 Erro na denominação da peça processual: nome errado dado à peça **não** prejudica o contribuinte, desde que o **prazo** e a **substância** estejam **corretos**
 
