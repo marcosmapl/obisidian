@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "829c09cb6c82717e",
+        "id": "d41bb8e8d8a31a4e",
         "type": "tabs",
         "children": [
           {
-            "id": "6aec7533726ffb6b",
+            "id": "ee8e0b566b498b9d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Da COSIP (art. 165).md",
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/Livro III - ZFM e ALCs/Da Zona Franca de Manaus (arts. 439 a 457).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Da COSIP (art. 165)"
+              "title": "Da Zona Franca de Manaus (arts. 439 a 457)"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "[\"disciplina\"]",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 360.5
+    "width": 448.5
   },
   "right": {
     "id": "3f0199eed23fed12",
@@ -99,7 +99,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Da COSIP (art. 165).md",
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/Livro III - ZFM e ALCs/Da Zona Franca de Manaus (arts. 439 a 457).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -136,16 +136,6 @@
               "icon": "lucide-archive",
               "title": "Todas as propriedades"
             }
-          },
-          {
-            "id": "c98519c48421c0e2",
-            "type": "leaf",
-            "state": {
-              "type": "graph-analysis",
-              "state": {},
-              "icon": "GA-ICON",
-              "title": "Graph Analysis"
-            }
           }
         ]
       }
@@ -165,10 +155,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6aec7533726ffb6b",
+  "active": "ee8e0b566b498b9d",
   "lastOpenFiles": [
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Do ITBI (art. 165).md",
+    "Media/Pasted image 20261216170250.png",
+    "Media/Pasted image 20261216165907.png",
+    "Media/Pasted image 20261216161223.png",
+    "Media/Pasted image 20261216144601.png",
+    "Media/Pasted image 20261216142732.png",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/MOC — LC 214 de 2025.md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Da COSIP (art. 165).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Do ITBI (art. 165).md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/MOC — LC 227 de 2026.md",
     "Media/Pasted image 20261215143918.png",
     "Media/Pasted image 20261215143537.png",
@@ -179,10 +175,6 @@
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Das Sujeição Ativa (art. 158 a 159).md",
     "Media/Pasted image 20261215112342.png",
     "Media/Pasted image 20261215111735.png",
-    "Media/Pasted image 20261215110956.png",
-    "Media/Pasted image 20261215110914.png",
-    "Media/Pasted image 20261215110726.png",
-    "Media/Pasted image 20261215110620.png",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Do Contribuinte (art. 157).md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Da Alíquota (art. 156).md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Da Base de Cálculo (arts. 152 a 155).md",
@@ -203,8 +195,6 @@
     "Concursos/Economia/01 - Conceitos Fundamentais/Bem Substituto.md",
     "Concursos/Economia/01 - Conceitos Fundamentais/Bem Complementar.md",
     "Concursos/Economia/04 - Elasticidades/Elasticidade - Preço da Demanda.md",
-    "Concursos/Economia/01 - Conceitos Fundamentais/Bem de Giffen.md",
-    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Essencial.md",
     "Concursos/Discursivas",
     "Concursos/Direito Tributário/00 - Código Tributário Nacional",
     "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro",
