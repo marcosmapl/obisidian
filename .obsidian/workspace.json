@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Da COSIP (art. 165).md",
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/MOC — LC 214 de 2025.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Da COSIP (art. 165)"
+              "title": "MOC — LC 214 de 2025"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Da COSIP (art. 165).md",
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/MOC — LC 214 de 2025.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -138,7 +138,7 @@
             }
           },
           {
-            "id": "c98519c48421c0e2",
+            "id": "65b340c43e79dcc0",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -165,10 +165,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6aec7533726ffb6b",
+  "active": "c440628e32d1a2f4",
   "lastOpenFiles": [
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Do ITBI (art. 165).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Da COSIP (art. 165).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Do ITBI (art. 165).md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/MOC — LC 227 de 2026.md",
     "Media/Pasted image 20261215143918.png",
     "Media/Pasted image 20261215143537.png",
@@ -204,7 +205,6 @@
     "Concursos/Economia/01 - Conceitos Fundamentais/Bem Complementar.md",
     "Concursos/Economia/04 - Elasticidades/Elasticidade - Preço da Demanda.md",
     "Concursos/Economia/01 - Conceitos Fundamentais/Bem de Giffen.md",
-    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Essencial.md",
     "Concursos/Discursivas",
     "Concursos/Direito Tributário/00 - Código Tributário Nacional",
     "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro",
