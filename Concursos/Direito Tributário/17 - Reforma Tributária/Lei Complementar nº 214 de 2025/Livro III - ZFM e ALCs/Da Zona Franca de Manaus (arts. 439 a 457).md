@@ -1,7 +1,193 @@
 
-_Arts. 439 a 457 da LC nº 214/2025_
+## Art. 439 - Data Limite dos Benefíciso
 
-O Capítulo I do Título I do Livro III da LC nº 214/2025 disciplina o novo regime tributário do IBS e da CBS aplicável à ZFM, estabelecendo que os benefícios ali previstos **aplicam-se até a data estabelecida pelo art. 92-A do ADCT** (2073).
+- Até 2073 (art. 92-A do ADCT)
+
+---
+### Art. 440 - Definições
+
+### Indústria Incentivada
+
+PJ contribuinte do IBS e da CBS e habilitada na forma da LC nº 214/2025, para fruição de benefícios fiscais na industrialização de bens na Zona Franca de manaus, exceto pelos produtos não abrangidos.
+
+### Bem intermediário
+
+- a) Produto industrializado destinado à ==🔵incorporação==  ou ao ==🔵consumo em processo de industrialização== de outros bens, desde que o ==🔵destinatário imediato== seja ==🟠estabelecimento industrial==.
+- b) Produto ==🟠destinado à embalagem== pelos estabelecimentos industriais.
+
+### Bem Final
+
+Aquele sobre o qual não se agrega mais valor no processo produtivo e que é destinado ao consumo.
+
+---
+# Art. 441 - Produtos não comtemplados
+
+- Armas e munições
+- Fumo e seus derivados
+- Bebidas alcoólicas
+- Automóveis de passageiros
+- Petróleo, lubrificantes e combustíveis líquidos e gasoso derivados de petróleo, ==🔴exceto para indústria de refino de petróleo localizada na zona franca de Manaus==, em r==🟠elação exclusivamente às saídas internas para aquela área incentivada, desde que cumprido o processo produtivo básico, permanecendo a vedação para todas as demais etapas==.
+- Produtos de perfumaria ou de toucador, preparados e preparações cosméticas, salvo quando destinados a consumo interno na ZFM ou se produzidos com utilização de matérias-primas da fauna e da flora regionais, em conformidade com o processo produtivo básico.
+
+---
+## Art. 442 – Habilitação aos incentivos fiscais da ZFM
+
+### Requisitos para habilitação
+
+| Requisito                                        | Inciso I                      | Inciso II         |
+| ------------------------------------------------ | ----------------------------- | ----------------- |
+| Atividade comercial                              | Sim                           | Não               |
+| Fornecimento de serviços                         | Sim                           | Não               |
+| Atividade industrial não enquadrada no inciso II | Sim                           | Não               |
+| Atividade industrial incentivada                 | Não                           | Sim               |
+| Inscrição específica na Suframa                  | ==🟢Obrigatória==             | ==🟢Obrigatória== |
+| Aprovação de projeto técnico-econômico           | ==🔴Não exigida pelo inciso== | Obrigatória       |
+| Observância do Processo Produtivo Básico (PPB)   | ==🔴Não exigida pelo inciso== | Obrigatória       |
+
+![[Pasted image 20261216142732.png]]
+
+> [!note] Processo Produtivo Básico (PPB)
+> O PPB corresponde ao conjunto mínimo de operações realizadas no estabelecimento fabril que caracteriza a efetiva industrialização de determinado produto, para fins de fruição dos incentivos fiscais.
+> Sua finalidade é garantir que a atividade industrial incentivada envolva um processo produtivo efetivo, observadas as etapas exigidas para cada produto.
+
+### Participação do Estado e do Município
+
+O parágrafo único estabelece a ==🟠obrigatoriedade== de ouvir:
+- O Estado do Amazonas;
+- O Município de Manaus.
+
+---
+## Art. 443 - Importação de Bem Material
+
+![[Pasted image 20261216144601.png]]
+
+- Fica suspensa a incidência do IBS/CBS na Importação de Bem Material
+- Realizada por Indústria incentivada
+- Para utilização na ZFM.
+
+### Não se aplica
+
+- Bens não contemplados (art. 441)
+- Bens de uso e consumo pessoal, salvo se demonstrado que são necessários ao desenvolvimento da atividade do contribuinte vinculada ao PTE aprovado.
+
+### Conversão em Isenção
+
+- Bens importados forem consumidos ou incorporados em processo produtivo do importador
+- Após depreciação integral do Bem
+- Permanência por 48 meses no Ativo Imobilizado do estabelecimento adquirente
+
+> Caso seja remetidos para fora da ZFM, antes da conversão em isenção, o importador deverá recolher os tributos suspensos com os acréscimos legais cabíveis.
+
+
+---
+## Art. 444 – Crédito presumido de IBS nas importações para revenda na ZFM
+
+O art. 444 estabelece um incentivo fiscal destinado à importação de bens materiais para **revenda presencial na Zona Franca de Manaus**, mediante a concessão de crédito presumido de IBS, reduzindo o valor do imposto a ser recolhido na importação.
+
+Diferentemente do art. 443, que estabelece a suspensão do IBS e da CBS para a indústria incentivada, o art. 444 concede um crédito presumido exclusivamente de IBS.
+
+### Requisitos para fruição do benefício (caput)
+
+São requisitos cumulativos:
+- Contribuinte habilitado na forma do art. 442;
+- Sujeição ao regime regular ou ao Simples Nacional;
+- Importação de bem material;
+- Destinação do bem à revenda presencial na Zona Franca de Manaus.
+
+**Atenção:** o benefício não é exclusivo das indústrias incentivadas.
+
+### §§ 1º e 2º - Cálculo e utilização do crédito presumido
+
+O crédito presumido será calculado mediante a aplicação de percentual correspondente a **50% da alíquota do IBS incidente na importação**.
+
+O valor do crédito presumido deverá ser deduzido diretamente do IBS devido na importação.
+
+$$ CP = BX \times (Aliquota \times 50\%) $$
+
+$$ IBS_{recolher} = IBS_{incidente} - CP $$
+
+### § 3º - Apropriação de créditos integrais
+
+Embora o importador recolha apenas parte do IBS em razão do incentivo fiscal, aquele sujeito ao **regime regular do IBS** poderá apropriar e utilizar créditos integrais, correspondentes ao valor total do imposto incidente na importação, observadas as regras dos arts. 47 a 56 da LC nº 214/2025.
+
+Portanto, o crédito apropriado não fica limitado ao valor efetivamente recolhido na importação.
+
+![[Pasted image 20261216161223.png]]
+
+### § 4º - Descumprimento das condições
+
+O importador deverá recolher o valor do crédito presumido anteriormente deduzido, acrescido de multa e juros de mora, desde a data da importação, nas seguintes hipóteses:
+- A revenda não for realizada presencialmente na ZFM;
+- Não for comprovado o ingresso do bem no estabelecimento de destino na ZFM, nos prazos regulamentares;
+- O bem for revendido para fora da ZFM;
+- O bem for transferido para fora da ZFM.
+
+Não se exige novamente a totalidade do IBS, mas o montante correspondente ao benefício anteriormente utilizado, com os acréscimos legais cabíveis.
+
+---
+## Art. 445 - Redução a zero das alíquotas do IBS e da CBS nas operações destinadas à ZFM
+
+O art. 445 estabelece um incentivo fiscal aplicável às operações do mercado nacional que destinem bens materiais industrializados de origem nacional a contribuintes estabelecidos na Zona Franca de Manaus (ZFM).
+
+O benefício consiste na **redução a zero das alíquotas do IBS e da CBS, com manutenção dos créditos das operações antecedentes**, quando observados os requisitos legais.
+
+### Requisitos para fruição do benefício (caput)
+
+São requisitos cumulativos para a redução a zero das alíquotas:
+- ==🟠Operação originada fora== da Zona Franca de Manaus;
+- ==🟠Bem material industrializado de origem nacional==;
+- ==🟠Destinatário estabelecido na Zona Franca de Manaus==;
+- ==🟠Destinatário habilitado== na forma do art. 442;
+- Destinatário sujeito ao ==🟠regime regular do IBS e da CBS ou optante pelo Simples Nacional==.
+
+![[Pasted image 20261216165907.png]]
+
+> ==🔴Atenção: o benefício não é exclusivo de operações destinadas a indústrias incentivadas, podendo abranger empresas comerciais devidamente habilitadas.==
+
+### § 1º - Exclusões do benefício fiscal
+
+A redução a zero das alíquotas ==🔴não se aplica às operações com os bens previstos no art. 443, § 1º, da LC nº 214/2025==.
+
+|Bens excluídos|Exceções|
+|---|---|
+|Bens não contemplados pelo regime favorecido da ZFM, previstos no art. 441.|Ressalvas previstas no próprio art. 441.|
+|Bens de uso e consumo pessoal, previstos no art. 57.|Quando demonstrada sua necessidade para a atividade do contribuinte vinculada ao projeto técnico-econômico aprovado.|
+
+São, portanto, as mesmas exclusões estabelecidas para a suspensão do IBS e da CBS nas importações de bens materiais por indústria incentivada, prevista no art. 443.
+
+### § 2º - Manutenção dos créditos das operações antecedentes
+
+O ==🟠contribuinte sujeito ao regime regular do IBS e da CBS== que realiza a operação destinada à ZFM poderá apropriar e utilizar os créditos relativos às operações antecedentes, observadas as regras dos arts. 47 a 56 da LC nº 214/2025.
+
+Isso significa que, embora não haja débito de IBS e CBS na saída beneficiada pela alíquota zero, o fornecedor **não precisará estornar os créditos das operações anteriores em razão desse benefício**.
+
+Exemplo prático
+
+Uma indústria estabelecida em São Paulo adquire insumos para fabricar produtos que serão posteriormente comercializados para uma empresa habilitada na ZFM.
+
+![[Pasted image 20261216170250.png]]
+
+> ==🔴Atenção para a prova: a manutenção dos créditos prevista no § 2º refere-se ao fornecedor, sujeito ao regime regular, e não ao destinatário da mercadoria na ZFM.==
+
+### § 3º - Controle do ingresso dos bens
+
+Deverão ser instituídos controles específicos destinados a verificar o efetivo ingresso dos bens materiais na Zona Franca de Manaus, conforme estabelecido em regulamento.
+
+A finalidade é impedir que operações usufruam indevidamente dos incentivos fiscais sem que os bens efetivamente ingressem na área incentivada.
+
+### § 4º - Ausência de comprovação do ingresso
+
+Caso não seja comprovado o ingresso dos bens no destino, nos prazos estabelecidos em regulamento, o contribuinte deverá recolher:
+- O IBS e a CBS que seriam devidos caso não houvesse a redução a zero das alíquotas;
+- Os acréscimos legais cabíveis, na forma do art. 29, § 2º, da LC nº 214/2025.
+
+### § 5º - Industrialização por encomenda
+
+A redução a zero das alíquotas do IBS e da CBS também se aplica às operações com bens materiais intermediários submetidos à industrialização por encomenda.
+
+Por exemplo, uma indústria localizada na ZFM pode contratar uma empresa situada fora da área incentivada para realizar determinada etapa de industrialização de um bem intermediário, sendo possível a aplicação do benefício à operação abrangida pelo art. 445, observados os requisitos legais.
+
+
 
 ---
 ## 1.1. Conceitos Fundamentais
