@@ -1,5 +1,5 @@
 
-## Art. 439 - Data Limite dos Benefíciso
+## Art. 439 - Data Limite dos Benefício
 
 - Até 2073 (art. 92-A do ADCT)
 
@@ -187,6 +187,22 @@ A redução a zero das alíquotas do IBS e da CBS também se aplica às operaç�
 
 Por exemplo, uma indústria localizada na ZFM pode contratar uma empresa situada fora da área incentivada para realizar determinada etapa de industrialização de um bem intermediário, sendo possível a aplicação do benefício à operação abrangida pelo art. 445, observados os requisitos legais.
 
+---
+## Art. 446 - IBS sobre entrada
+
+- Incidirá sobre entrada no estado do Amazonas
+- Bens materiais que tenham sido contemplados com a redução a Zero de Alíquotas
+- EXCETO: se destinados à indústria incentivada para utilização na ZFM.
+
+### § 1º Matriz
+
+- Contribuinte: Destinatário
+- Base de Cálculo: valor da operação
+- Alíquota: 70% da alíquota original, caso não houvesse redução a zero
+
+### § 2º Creditamento
+
+- O valor do IBS pago, permitirá ao contribuinte apropriação e a utilização do crédito do imposto.
 
 
 ---
