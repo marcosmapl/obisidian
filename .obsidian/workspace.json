@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Direito Constitucional/02 - Princípios Fundamentais/Fundamentos da República.md",
+                "file": "Concursos/Direito Constitucional/03 - Dos Direitos e Deveres Individuais e Coletivos/Art. 5º, I - Igualdade.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fundamentos da República"
+              "title": "Art. 5º, I - Igualdade"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/Livro III - ZFM e ALCs/Da Zona Franca de Manaus (arts. 439 a 457).md",
+                "file": "Concursos/Direito Constitucional/03 - Dos Direitos e Deveres Individuais e Coletivos/Art. 5º, I - Igualdade.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -138,50 +138,7 @@
             }
           },
           {
-            "id": "65b340c43e79dcc0",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
-            }
-          },
-          {
-            "id": "e305222b30f5ce68",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/Livro III - ZFM e ALCs/Da Zona Franca de Manaus (arts. 439 a 457).md",
-                "collapseAll": false,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "Links inversos"
-            }
-          },
-          {
-            "id": "d7037749032cf723",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/Livro III - ZFM e ALCs/Da Zona Franca de Manaus (arts. 439 a 457).md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "Links de saída"
-            }
-          },
-          {
-            "id": "0ce825669bd285eb",
+            "id": "2ec8d56e753902fa",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -190,8 +147,7 @@
               "title": "Graph Analysis"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "horizontal",
@@ -211,47 +167,51 @@
   },
   "active": "6aec7533726ffb6b",
   "lastOpenFiles": [
-    "Concursos/Direito Constitucional/02 - Princípios Fundamentais/MOC — Princípios Fundamentais.md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/Livro III - ZFM e ALCs/Da Zona Franca de Manaus (arts. 439 a 457).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 214 de 2025/MOC — LC 214 de 2025.md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Emenda Constitucional nº 132 de 2023/MOC — Emenda Constitucional nº 132 de 2023.md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Da COSIP (art. 165).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais/Do ITBI (art. 165).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/MOC — LC 227 de 2026.md",
+    "Concursos/Direito Constitucional/03 - Dos Direitos e Deveres Individuais e Coletivos/MOC — Dos Direitos e Deveres Individuais e Coletivos.md",
+    "Concursos/Direito Constitucional/03 - Dos Direitos e Deveres Individuais e Coletivos/Art. 5º, caput - Direito à vida.md",
+    "Concursos/Direito Constitucional/03 - Dos Direitos e Deveres Individuais e Coletivos/Art. 5º, caput - Direitos fundamentais.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/MOC — Dos Partidos Políticos.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 9º - Campanhas de pessoas negras.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 8º - Campanhas de mulheres.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 7º - Participação das mulheres.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 6º - Fidelidade partidária.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 5º - Migração por desempenho.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 4º - Organização paramilitar.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 3º, II - Desempenho por cadeiras.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 3º - Cláusula de desempenho.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 3º, I - Desempenho por votos.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 2º - Registro no TSE.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 1º - Autonomia e coligações.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, § 10 - Doações de campanha.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, IV - Atuação parlamentar.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, III - Contas partidárias.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, II - Independência externa.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, I - Caráter nacional.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos/Art. 17, caput - Liberdade partidária.md",
+    "Concursos/Direito Constitucional/07 - Dos Partidos Políticos",
+    "Concursos/Direito Constitucional/06 - Dos Direitos Políticos/MOC — Dos Direitos Políticos.md",
+    "Concursos/Direito Constitucional/06 - Dos Direitos Políticos/Art. 16 - Anterioridade eleitoral.md",
+    "Concursos/Direito Constitucional/06 - Dos Direitos Políticos/Art. 15, V - Improbidade administrativa.md",
+    "Concursos/Direito Constitucional/06 - Dos Direitos Políticos/Art. 15, IV - Recusa de obrigação.md",
+    "Concursos/Direito Constitucional/06 - Dos Direitos Políticos/Art. 15, III-A - Prisão provisória.md",
+    "Concursos/Direito Constitucional/06 - Dos Direitos Políticos",
+    "Concursos/Direito Constitucional/05 - Da Nacionalidade",
+    "Concursos/Direito Constitucional/04 - Dos Direitos Sociais",
+    "Concursos/Direito Constitucional/03 - Dos Direitos e Deveres Individuais e Coletivos",
     "Media/Pasted image 20261215143918.png",
     "Media/Pasted image 20261215143537.png",
     "Media/Pasted image 20261215143524.png",
     "Media/Pasted image 20261215143336.png",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Da Fiscalização (art. 160 a 163).md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro III - Disposições Finais",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Das Sujeição Ativa (art. 158 a 159).md",
     "Media/Pasted image 20261215112342.png",
     "Media/Pasted image 20261215111735.png",
     "Media/Pasted image 20261215110956.png",
     "Media/Pasted image 20261215110914.png",
     "Media/Pasted image 20261215110726.png",
     "Media/Pasted image 20261215110620.png",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Do Contribuinte (art. 157).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Da Alíquota (art. 156).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Da Base de Cálculo (arts. 152 a 155).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Do Momento da Ocorrência do Fato Gerador (art. 151).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Do Fato Gerador (art. 148).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Da Imunidade e da Não Incidência (arts. 149 e 150).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD/Disposições Preliminares (arts. 146 e 147).md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Da Assessoria de Relações Institucionais e Interfederativas (arts. 19 a 20).md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro II - ITCMD",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Das Normas Processuais (arts. 54 a 66).md",
-    "Concursos/Auditoria/07 - Procedimentos de Auditoria/Procedimentos de Avaliação de Risco.md",
-    "Concursos/Auditoria/07 - Procedimentos de Auditoria/MOC — Procedimentos de Auditoria.md",
-    "Concursos/Auditoria/07 - Procedimentos de Auditoria/Procedimentos de Auditoria.md",
-    "Concursos/Economia/04 - Elasticidades/Elasticidade - Renda da Demanda.md",
-    "Concursos/Economia/04 - Elasticidades/Elasticidade - Preço Cruzada.md",
-    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Normal.md",
-    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Inferior.md",
-    "Concursos/Economia/01 - Conceitos Fundamentais/Bem Substituto.md",
     "Concursos/Discursivas",
     "Concursos/Direito Tributário/00 - Código Tributário Nacional",
-    "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro",
-    "Concursos/Legislação Aduaneira"
+    "Concursos/Legislação Aduaneira/01 - Jurisdição e Controle Aduaneiro"
   ]
 }
