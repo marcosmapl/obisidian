@@ -59,6 +59,6 @@ updated: 2026-01-04T16:25:00
 
 - [[Imunidade Tributária  — Conceito]]
 - [[Limitações ao Poder de Tributar]]
-- [[Partidos Políticos]]
-- [[Direitos Sociais]]
+- [[MOC — Dos Partidos Políticos|Partidos Políticos]]
+- [[MOC — Dos Direitos Sociais|Direitos Sociais]]
 - [[Competência Tributária]]
