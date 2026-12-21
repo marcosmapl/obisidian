@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/MOC — Análise das Demonstrações Contábeis.md",
+                "file": "Concursos/Legislação Tributária Municipal/Lei Complementar nº 101 de 2000 (LRF).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MOC — Análise das Demonstrações Contábeis"
+              "title": "Lei Complementar nº 101 de 2000 (LRF)"
             }
           }
         ]
@@ -55,11 +55,11 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
-                "matchingCase": false,
-                "explainSearch": false,
+                "query": "\"LRF\"",
+                "matchingCase": true,
+                "explainSearch": true,
                 "collapseAll": false,
-                "extraContext": false,
+                "extraContext": true,
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
@@ -99,7 +99,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/MOC — Análise das Demonstrações Contábeis.md",
+                "file": "Concursos/Legislação Tributária Municipal/Lei Complementar nº 101 de 2000 (LRF).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -138,7 +138,7 @@
             }
           },
           {
-            "id": "b5eb5ee171e23cb9",
+            "id": "e3f210b16cdc11c8",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -165,10 +165,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c440628e32d1a2f4",
+  "active": "6aec7533726ffb6b",
   "lastOpenFiles": [
-    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/02 - Índices de Rentabilidade/MOC — Índices de Rentabilidade.md",
+    "Media/Pasted image 20261221161945.png",
+    "Media/Pasted image 20261221161926.png",
+    "Media/Pasted image 20261221161906.png",
+    "Media/Pasted image 20261221161844.png",
+    "Media/Pasted image 20261221161745.png",
+    "Media/Pasted image 20261221153023.png",
+    "Media/Pasted image 20261221152904.png",
+    "Media/Pasted image 20261221152705.png",
+    "Media/Pasted image 20261221152536.png",
+    "Media/Pasted image 20261221152534.png",
+    "Concursos/Legislação Tributária Municipal/MOC — Legislação Tributária Municipal.md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Da Distribuição da Receita Retida para Fins de Transição (arts. 114 a 116).md",
     "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/MOC — Análise das Demonstrações Contábeis.md",
+    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/02 - Índices de Rentabilidade/MOC — Índices de Rentabilidade.md",
     "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/MOC — Índices de Lucratividade.md",
     "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/Margem Bruta (MB).md",
     "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/Margem Líquida (ML).md",
@@ -177,8 +189,6 @@
     "Concursos/Direito Processual Penal/01 - Do Inquérito Policial/MOC — Do Inquérito Policial.md",
     "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/03 - Da Ausência (arts. 22 a 39).md",
     "Media/Pasted image 20261220092539.png",
-    "Media/Pasted image 20261220091621.png",
-    "Media/Pasted image 20261220091338.png",
     "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/01 - Da Personalidade e da Capacidade (arts. 1º a 10).md",
     "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/02 - Dos Direitos da Personalidade (arts. 11 a 21).md",
     "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas",
@@ -194,9 +204,6 @@
     "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 4º - Perda de nacionalidade.md",
     "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 3º, VII - Ministro da Defesa.md",
     "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 3º, VI - Oficiais militares.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 3º, V - Carreira diplomática.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 3º, IV - Ministros do STF.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 3º, III - Presidência do Senado.md",
     "Concursos/Direito Constitucional/20 - Controle de Constitucionalidade",
     "Concursos/Direito Constitucional/19 - Tributação e Orçamento",
     "Concursos/Direito Constitucional/18 - Ordem Econômica e Financeira",
@@ -205,13 +212,6 @@
     "Concursos/Direito Constitucional/15 - Intervenção Federal e Estadual",
     "Concursos/Direito Constitucional/14 - Funções Essenciais à Justiça",
     "Concursos/Direito Constitucional/13 - Poder Judiciário",
-    "Concursos/Direito Constitucional/12 - Poder Executivo",
-    "Media/Pasted image 20261215143918.png",
-    "Media/Pasted image 20261215143537.png",
-    "Media/Pasted image 20261215143524.png",
-    "Media/Pasted image 20261215143336.png",
-    "Media/Pasted image 20261215112342.png",
-    "Media/Pasted image 20261215111735.png",
-    "Media/Pasted image 20261215110956.png"
+    "Concursos/Direito Constitucional/12 - Poder Executivo"
   ]
 }

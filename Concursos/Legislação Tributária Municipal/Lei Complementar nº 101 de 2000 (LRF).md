@@ -1,8 +1,6 @@
 
 
-## Disposições Gerais
-
-### Art. 1º
+## Art. 1º - Abrangência
 
 § 1º A responsabilidade na gestão fiscal pressupõe a **ação planejada e transparente**, em que se **previnem riscos** e **corrigem desvios** capazes de **afetar o equilíbrio das contas públicas**, mediante o **cumprimento de metas de resultados entre receitas e despesas** e a **obediência a limites e condições** no que tange a **renúncia de receita**, **geração de despesas** com pessoal, da seguridade social e outras, **dívidas consolidada e mobiliária**, **operações de crédito**, inclusive por **antecipação de receita**, **concessão de garantia** e inscrição em **Restos a Pagar**.
 
@@ -20,8 +18,10 @@
 - **Ministério Público**
 - As respectivas **administrações diretas**, **fundos**, **autarquias**, **fundações** e **empresas estatais dependentes**;
 
+![[Pasted image 20261221152536.png]]
+
 ---
-## Receita Corrente Líquida (RCL)
+## Art. 2º - Receita Corrente Líquida (RCL)
 
 Art. 2° V - **receita corrente líquida**: somatório das receitas tributárias, de contribuições, patrimoniais, industriais, agropecuárias, de serviços, transferências correntes e outras receitas também correntes, **deduzidos**:
 - a) na **União**:
@@ -37,44 +37,59 @@ Art. 2° V - **receita corrente líquida**: somatório das receitas tributárias
 
 > **Receita Corrente Líquida (RCL)**: Calculada somando-se as receitas arrecadas no **mês de referência** e no **onze anteriores**, ==excluídas as duplicidades==.
 
+![[Pasted image 20261221161745.png]]
+
+![[Pasted image 20261221152705.png]]
+
 ---
-## Da Lei de Diretrizes Orçamentárias
+## Art. 4º - Da Lei de Diretrizes Orçamentárias
 
 Art. 4º I - disporá também sobre:
 - equilíbrio entre **receitas** e **despesas**;
 - critérios e forma de **limitação de empenho**;
 - demais condições e exigências para **transferências de recursos a entidades públicas e privadas**;
 
+§ 1º Integrará o projeto de lei de diretrizes orçamentárias ==🔵Anexo de Metas Fiscais==, em que serão estabelecidas ==🟠metas anuais==, em valores correntes e constantes, relativas a receitas, despesas, resultados nominal e primário e montante da dívida pública, ==🟠para o exercício a que se referirem e para os dois seguintes==.
 
-§ 1.º Integrará o projeto de lei de diretrizes orçamentárias **Anexo de Metas Fiscais**:
-- I - **avaliação do cumprimento das metas** relativas ao ano anterior;
-- II - demonstrativo das **metas anuais** (comparando-as com as fixadas nos três exercícios anteriores);
-- III - **evolução do patrimônio líquido**, também nos últimos três exercícios;
-- IV - **avaliação da situação financeira e atuarial**;
-- V - demonstrativo da **estimativa e compensação da renúncia de receita** e da **margem de expansão das despesas obrigatórias de caráter continuado**.
+![[Pasted image 20261221153023.png]]
 
+§ 2º O Anexo conterá, ainda:
+- I - avaliação do cumprimento das metas relativas ao ano anterior;
+- II - demonstrativo das metas anuais, instruído com memória e metodologia de cálculo que justifiquem os resultados pretendidos, comparando-as com as fixadas nos três exercícios anteriores, e evidenciando a consistência delas com as premissas e os objetivos da política econômica nacional;
+- III - evolução do patrimônio líquido, também nos últimos três exercícios, destacando a origem e a aplicação dos recursos obtidos com a alienação de ativos;
+- IV - avaliação da situação financeira e atuarial:
+	- a) dos regimes geral de previdência social e próprio dos servidores públicos e do Fundo de Amparo ao Trabalhador;
+	- b) dos demais fundos públicos e programas estatais de natureza atuarial;
+- V - demonstrativo da estimativa e compensação da renúncia de receita e da margem de expansão das despesas obrigatórias de caráter continuado.
+- VI – quadro demonstrativo do cálculo da meta do resultado primário de que trata o § 1º deste artigo, que evidencie os principais agregados de receitas e despesas, os resultados, comparando-os com os valores programados para o exercício em curso e os realizados nos 2 (dois) exercícios anteriores, e as estimativas para o exercício a que se refere a lei de diretrizes orçamentárias e para os subsequentes.
 
-§ 3.º A lei de diretrizes orçamentárias conterá **Anexo de Riscos Fiscais**, onde serão avaliados os **passivos contingentes** e **outros riscos** capazes de afetar as contas públicas
+§ 3.º A lei de diretrizes orçamentárias conterá Anexo de Riscos Fiscais, onde serão avaliados os passivos contingentes e outros riscos capazes de afetar as contas públicas
+
+§ 5º No caso da ==🔵União==, o ==🔵Anexo de Metas Fiscais== do projeto de lei de diretrizes orçamentárias conterá também:
+- I - as ==🟠metas anuais para o exercício a que se referir e para os 3 (três) seguintes==, com o objetivo de garantir sustentabilidade à trajetória da dívida pública;
+### Funções da LDO (CF/88 x LRF)
+
+![[Pasted image 20261221152904.png]]
 
 ---
 ## Da Lei Orçamentária Anual
 
-**Regra geral:** o projeto da **LOA** deve ser compatível com **PPA + LDO + LRF**.
+> **Regra geral:** o projeto da **LOA** deve ser compatível com **PPA + LDO + LRF**.
 
 ### O que deve constar/acompanhar a LOA
 
-- **I — Compatibilidade:** anexo demonstrando que a programação orçamentária é compatível com **objetivos e metas fiscais** da LDO.
-- **II — Demonstrativos e compensações:**
-    - demonstrativo regionalizado dos efeitos de **isenções, anistias, remissões, subsídios e benefícios** financeiros, tributários e creditícios;
-    - medidas de compensação para **renúncia de receita** e **aumento de despesas obrigatórias continuadas**.
-- **III — Reserva de contingência:**
-    - montante e forma de utilização definidos na **LDO**;
-    - calculada com base na **Receita Corrente Líquida (RCL)**;
-    - destinada a **passivos contingentes, riscos e eventos fiscais imprevistos**.
-- **IV — Incentivos e benefícios:** estimativa global dos benefícios de natureza **tributária, financeira e creditícia**, para pessoas físicas e jurídicas.
-- **V — Despesas:** anexo com estimativa das **despesas financeiras** e das **despesas primárias obrigatórias e discricionárias**:
-    - exercício de elaboração; **+**
-    - **2 exercícios subsequentes**.
+- I — Compatibilidade: anexo demonstrando que a programação orçamentária é compatível com objetivos e metas fiscais da LDO.
+- II — Demonstrativos e compensações:
+    - demonstrativo regionalizado dos efeitos de isenções, anistias, remissões, subsídios e benefícios financeiros, tributários e creditícios;
+    - medidas de compensação para renúncia de receita e aumento de despesas obrigatórias continuadas.
+- III — Reserva de contingência:
+    - montante e forma de utilização definidos na LDO;
+    - calculada com base na Receita Corrente Líquida (RCL);
+    - destinada a passivos contingentes, riscos e eventos fiscais imprevistos.
+- IV — Incentivos e benefícios: estimativa global dos benefícios de natureza tributária, financeira e creditícia, para pessoas físicas e jurídicas.
+- V — Despesas: anexo com estimativa das despesas financeiras e das despesas primárias obrigatórias e discricionárias:
+    - exercício de elaboração; +
+    - 2 exercícios subsequentes.
 
 ### Dívida pública
 
@@ -181,6 +196,8 @@ E memorize as principais vedações:
     - **Arrecadar efetivamente** todos os tributos de competência do ente.
 - Quem não cumprir isso **não poderá receber transferências voluntárias**, no que se refere aos **impostos**.
 
+![[Pasted image 20261221161906.png]]
+
 ### Art. 12 — Previsão da receita  
 
 A previsão deve considerar:
@@ -207,6 +224,8 @@ As receitas previstas de operações de crédito **não podem superar as despesa
 - O Executivo deve disponibilizar as estimativas de receita aos demais Poderes e ao MP **pelo menos 30 dias antes** do prazo final para envio das propostas orçamentárias.
 - Inclui a **receita corrente líquida (RCL)** e as respectivas memórias de cálculo.
 
+![[Pasted image 20261221161926.png]]
+
 ### Art. 13 — Metas de arrecadação
 
 No mesmo prazo do art. 8º, o Executivo deve desdobrar a previsão de receitas em **metas bimestrais de arrecadação**.
@@ -216,6 +235,8 @@ Quando aplicável, devem ser especificadas:
 - Medidas de combate à **evasão e sonegação**;
 - Quantidade e valores das **ações judiciais para cobrança da dívida ativa**;
 - Evolução dos **créditos tributários passíveis de cobrança administrativa**.
+
+![[Pasted image 20261221161945.png]]
 
 ### 🎯 Para memorizar
 
@@ -230,6 +251,8 @@ Quando aplicável, devem ser especificadas:
 - **30 dias** → informações de receita aos demais Poderes/MP
 - **Bimestral** → metas de arrecadação
 - **Operações de crédito ≤ despesas de capital** → Regra de Ouro
+
+![[Pasted image 20261221161844.png]]
 
 ---
 ## Da Renúncia de Receita
