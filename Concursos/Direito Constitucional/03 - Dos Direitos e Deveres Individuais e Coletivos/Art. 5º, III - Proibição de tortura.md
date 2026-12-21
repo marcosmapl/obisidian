@@ -13,4 +13,4 @@ updated: 2026-12-19T12:06:00
 A vedação protege a integridade física e psíquica inclusive durante uma prisão legítima. **STF, SV 11.** O uso de algemas exige resistência, receio fundamentado de fuga ou perigo à integridade física e justificativa escrita da excepcionalidade.
 
 ---
-[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) · [STF · Jurisprudência](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF)
+[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html)

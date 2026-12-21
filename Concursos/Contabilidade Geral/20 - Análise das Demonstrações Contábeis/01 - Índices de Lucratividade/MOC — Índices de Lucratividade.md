@@ -5,9 +5,9 @@
 - Evidenciam a eficiência da empresa em produzir lucro por meio das suas vendas.
 - Conhecidos como **Índices de Margem** → Obtidos pela **Análise Vertical da DRE.**
 
+- [[Margem Bruta (MB)]]
 - [[Margem Operacional (MO)]]
 - [[Margem Líquida (ML)]]
-- [[Margem Bruta (MB)]]
 
 | **ÍNDICES DE LUCRATIVIDADE** |                                      |                                                                                                                              |
 | ---------------------------- | ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |

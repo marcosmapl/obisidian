@@ -19,4 +19,4 @@ O sigilo dos dados financeiros protege a vida privada. Distinga **acesso institu
 **Veja também** · [[Art. 5º, X - Privacidade e imagem|Privacidade e imagem]] · [[Art. 5º, XII - Sigilo das comunicações|Sigilo das comunicações]] · [[Art. 5º, LXXIX - Proteção de dados|Proteção de dados]]
 
 ---
-[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) · [STF · Tema 225](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=225)
+[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) 

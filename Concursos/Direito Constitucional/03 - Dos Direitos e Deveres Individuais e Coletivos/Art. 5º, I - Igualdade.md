@@ -21,4 +21,4 @@ A igualdade **na lei** orienta o legislador. A igualdade **perante a lei** orien
 **Veja também** · [[Art. 5º, caput - Direitos fundamentais|Direitos fundamentais]] · [[Art. 5º, caput - Direito à vida|Direito à vida]] · [[Art. 5º, II - Legalidade|Legalidade]] · [[Art. 5º, XXII - Propriedade|Propriedade]]
 
 ---
-[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) · [STF · Jurisprudência](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF)
+[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html)

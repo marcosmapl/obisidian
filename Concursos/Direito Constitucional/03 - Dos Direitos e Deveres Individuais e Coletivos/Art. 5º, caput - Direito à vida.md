@@ -22,4 +22,4 @@ A proteção alcança a sobrevivência e condições dignas de existência. A pr
 > ![[Pasted image 20260521113958.png]]
 
 ---
-[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) · [STF · Jurisprudência](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF)
+[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html)

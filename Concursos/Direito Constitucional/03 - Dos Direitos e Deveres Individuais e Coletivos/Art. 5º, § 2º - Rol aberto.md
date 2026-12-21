@@ -15,4 +15,4 @@ Há direitos fundamentais fora do art. 5º. O regime, os princípios constitucio
 **Veja também** · [[Art. 5º, LXVII - Prisão civil por dívida|Prisão civil por dívida]] · [[Art. 5º, § 3º - Tratados de direitos humanos|Tratados de direitos humanos]]
 
 ---
-[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) · [STF · Jurisprudência](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF)
+[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) 

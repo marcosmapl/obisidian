@@ -21,4 +21,4 @@ O intérprete deve dar a maior eficácia possível aos direitos fundamentais des
 **Veja também** · [[Art. 5º, § 2º - Rol aberto|Rol aberto]] · [[Art. 5º, § 3º - Tratados de direitos humanos|Tratados de direitos humanos]] · [[Art. 5º, § 4º - Tribunal Penal Internacional|Tribunal Penal Internacional]]
 
 ---
-[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) · [STF · Jurisprudência](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF)
+[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html)

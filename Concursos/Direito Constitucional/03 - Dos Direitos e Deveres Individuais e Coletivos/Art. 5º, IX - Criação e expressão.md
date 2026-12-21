@@ -15,4 +15,4 @@ Uma obra científica, artística ou jornalística pode circular sem licença pr�
 **Veja também** · [[Art. 5º, IV - Manifestação do pensamento|Manifestação do pensamento]] · [[Art. 5º, XIV - Sigilo da fonte|Sigilo da fonte]] · [[Art. 5º, XVI - Reunião|Reunião]]
 
 ---
-[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) · [STF · Jurisprudência](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF)
+[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) 

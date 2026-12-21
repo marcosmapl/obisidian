@@ -13,4 +13,4 @@ updated: 2026-12-19T12:06:00
 Contraditório é conhecer e poder influenciar a decisão. Ampla defesa é usar os meios lícitos disponíveis. **STF.** A ausência de advogado no PAD, por si só, não ofende a Constituição (SV 5). O defensor acessa os elementos já documentados que interessem à defesa no procedimento investigatório (SV 14).
 
 ---
-[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) · [STF · Jurisprudência](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF)
+[CF, art. 5º](https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html) 

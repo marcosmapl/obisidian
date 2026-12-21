@@ -24,9 +24,8 @@ updated: 2026-12-19T12:06:00
 >
 > VII - de Ministro de Estado da Defesa.
 
-Agrupe em **linha de substituição presidencial**, **todos os ministros do STF**, **diplomacia** e **defesa**. O presidente de cada Casa do Congresso deve ser nato. Para o cargo de deputado ou senador, por si, admite-se naturalizado.
 
-**Teste rápido.** Quem é chamado a exercer a Presidência da República se o titular estiver impedido? Pela ordem, o vice-presidente e os presidentes da Câmara, do Senado e do STF. Ao revisar o rol, acrescente os demais ministros do STF, a carreira diplomática, os oficiais das Forças Armadas e o ministro da Defesa.
+> Mnemônico: MP3.COM
 
 **Veja também** · [[Art. 12, § 3º, I - Presidente e vice|Presidente e vice]] · [[Art. 12, § 3º, II - Presidência da Câmara|Presidência da Câmara]] · [[Art. 12, § 3º, III - Presidência do Senado|Presidência do Senado]] · [[Art. 12, § 3º, IV - Ministros do STF|Ministros do STF]] · [[Art. 12, § 3º, V - Carreira diplomática|Carreira diplomática]] · [[Art. 12, § 3º, VI - Oficiais militares|Oficiais militares]] · [[Art. 12, § 3º, VII - Ministro da Defesa|Ministro da Defesa]]
 
