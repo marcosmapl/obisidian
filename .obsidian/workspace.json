@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Legislação Tributária Municipal/Lei nº 459 de 1998 (ITBI).md",
+                "file": "Concursos/Legislação Tributária Municipal/Lei 459_1998 e Decreto 4818_2000 (ITBI).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lei nº 459 de 1998 (ITBI)"
+              "title": "Lei 459_1998 e Decreto 4818_2000 (ITBI)"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 325.39799880981445
+    "width": 368.3029365539551
   },
   "right": {
     "id": "3f0199eed23fed12",
@@ -99,7 +99,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Legislação Tributária Municipal/Lei nº 459 de 1998 (ITBI).md",
+                "file": "Concursos/Legislação Tributária Municipal/Lei 459_1998 e Decreto 4818_2000 (ITBI).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -138,7 +138,7 @@
             }
           },
           {
-            "id": "b699a3abf6b61363",
+            "id": "2d7ba0e625a684d8",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -167,21 +167,24 @@
   },
   "active": "6aec7533726ffb6b",
   "lastOpenFiles": [
+    "Media/Pasted image 20261222163435.png",
+    "Media/Pasted image 20261222163125.png",
+    "Media/Pasted image 20261222162732.png",
+    "Concursos/Legislação Tributária Municipal/Decreto 4.818 de 2000 (ITBI).md",
+    "Concursos/Legislação Tributária Municipal/Lei 459_1998 e Decreto 4818_2000 (ITBI).md",
+    "Media/Pasted image 20261222160145.png",
+    "Media/Pasted image 20261222160115.png",
+    "Media/Pasted image 20261222160113.png",
+    "Media/Pasted image 20261222160056.png",
+    "Media/Pasted image 20261222160033.png",
+    "Media/Pasted image 20261222151214.png",
+    "Media/Pasted image 20261222151019.png",
+    "Concursos/Legislação Tributária Municipal/Decreto Lei nº 356 de 1968.md",
+    "Concursos/Legislação Tributária Municipal/Decreto nº 61.244 de 1967.md",
+    "Concursos/Legislação Tributária Municipal/Decreto nº 6.759 de 2009.md",
     "Media/Pasted image 20261221221801.png",
-    "Concursos/Direito Tributário/18 - Jurisprudência/Tema nº 796 (STF).md",
-    "Concursos/Legislação Tributária Municipal/Lei nº 459 de 1998 (ITBI).md",
     "Concursos/Direito Tributário/18 - Jurisprudência/Tema nº 1.348 (STF).md",
-    "Media/Pasted image 20261221215631.png",
-    "Media/Pasted image 20261221214515.png",
-    "Media/Pasted image 20261221213521.png",
     "Concursos/Legislação Tributária Municipal/Lei Complementar nº 101 de 2000 (LRF).md",
-    "Media/Pasted image 20261221161945.png",
-    "Media/Pasted image 20261221161926.png",
-    "Media/Pasted image 20261221161906.png",
-    "Media/Pasted image 20261221161844.png",
-    "Media/Pasted image 20261221161745.png",
-    "Media/Pasted image 20261221153023.png",
-    "Media/Pasted image 20261221152904.png",
     "Concursos/Legislação Tributária Municipal/MOC — Legislação Tributária Municipal.md",
     "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Da Distribuição da Receita Retida para Fins de Transição (arts. 114 a 116).md",
     "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/MOC — Análise das Demonstrações Contábeis.md",
@@ -201,9 +204,6 @@
     "Concursos/Direito Constitucional/05 - Da Nacionalidade/MOC — Da Nacionalidade.md",
     "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, II - Naturalização.md",
     "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, I - Brasileiros natos.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, caput - Nacionalidade.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 5º - Reaquisição.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 4º, II - Renúncia expressa.md",
     "Concursos/Direito Constitucional/20 - Controle de Constitucionalidade",
     "Concursos/Direito Constitucional/19 - Tributação e Orçamento",
     "Concursos/Direito Constitucional/18 - Ordem Econômica e Financeira",
