@@ -5,11 +5,13 @@
 
 O **Imposto Sobre a Transmissão "Inter Vivos", a Qualquer Título, Por Ato Oneroso, de Bens Imóveis (ITBI)** incide sobre transmissões relativas a imóveis situados no território do Município de Manaus.
 
-- **Fato Gerador (Art. 1º):**
-    - **Transmissão onerosa**, a qualquer título, de **propriedade e domínio útil de bens imóveis** por natureza ou acessão física.
-    - **Transmissão onerosa** de **direitos reais sobre imóveis**, exceto os de garantia.
-    - **Cessão onerosa** de **direitos relativos à aquisição desses bens**.
+- I - **Transmissão onerosa**, a qualquer título, de **propriedade e domínio útil de bens imóveis** por natureza ou acessão física.
+- II - **Transmissão onerosa** de **direitos reais sobre imóveis**, ==🔴exceto os de garantia==.
+- III - **Cessão onerosa** de **direitos relativos à aquisição desses bens**.
 
+![[Pasted image 20261221213521.png]]
+
+---
 ### Art. 2º -  Hipóteses de Incidência
 
 - **Principais Hipóteses Específicas de Incidência (Art. 2º):**
@@ -39,7 +41,73 @@ O **Imposto Sobre a Transmissão "Inter Vivos", a Qualquer Título, Por Ato Oner
 | § 4º        | Imposto devido conforme a lei da data da aquisição.                                  |
 | § 5º        | Alienação da totalidade do patrimônio da pessoa jurídica.                            |
 
+#### Inciso I — Integralização do capital social
+
+Não incide ITBI sobre a transmissão de imóveis ou direitos destinados à integralização do capital social de pessoa jurídica.
+
+**Exemplo:** um sócio transfere um imóvel de R$ 500 mil para uma sociedade, a título de integralização de sua participação societária.
+
+#### Inciso II — Reorganização societária
+
+Não incide ITBI sobre a transmissão de bens ou direitos decorrente de:
+
+|Operação|Conceito|
+|---|---|
+|**Fusão**|União de sociedades para formar uma nova.|
+|**Incorporação**|Absorção de uma sociedade por outra.|
+|**Cisão**|Transferência de parcelas do patrimônio de uma sociedade para outras.|
+|**Extinção**|Encerramento da pessoa jurídica.|
+
+Nessas operações, permanece relevante a exceção constitucional relacionada à atividade imobiliária preponderante do adquirente.
+
+#### Inciso III — Direitos reais de garantia
+
+Não incide ITBI sobre operações envolvendo direitos reais de garantia, pois estão expressamente excluídos da competência tributária pelo art. 156, II, da CF/88.
+
+**Exemplos:** hipoteca e anticrese.
+
+#### Inciso IV — Desincorporação do patrimônio
+
+Não incide ITBI quando os bens anteriormente transferidos à pessoa jurídica para integralização do capital social retornarem aos seus **primitivos alienantes**.
+
+**Exemplo:** um sócio integraliza o capital social mediante a transferência de um imóvel e, posteriormente, em operação de desincorporação, recebe de volta esse mesmo imóvel.
+
+A regra também está prevista no art. 36, parágrafo único, do CTN.
+
+#### Inciso V — Imunidades tributárias
+
+Abrange as imunidades subjetivas previstas no art. 150, VI, da Constituição Federal:
+- União, Estados, DF e Municípios;
+- Autarquias e fundações públicas abrangidas pela imunidade;
+- Entidades religiosas e templos de qualquer culto;
+- Partidos políticos, inclusive suas fundações;
+- Entidades sindicais dos trabalhadores;
+- Instituições de educação e assistência social sem fins lucrativos.
+
+Devem ser observados os requisitos e limites constitucionais e legais aplicáveis a cada entidade, inclusive a vinculação às finalidades essenciais, quando exigida.
+
+#### § 1º — Exceção da atividade preponderante
+
+Segundo a literalidade da legislação municipal, a não incidência dos **incisos II e IV** não se aplica quando o adquirente possuir como atividade preponderante:
+- Compra e venda de imóveis e respectivos direitos;
+- Locação de imóveis;
+- Arrendamento mercantil.
+
+#### §§ 2º e 3º — Apuração da atividade preponderante
+
+Considera-se ==🔵preponderante== a atividade imobiliária quando ==🟠mais de 50% da receita operacional da pessoa jurídica adquirente== decorrer das atividades mencionadas no § 1º.
+
+- § 2º — Regra geral: 
+	- ==🟠Dois anos anteriores e dois anos posteriores à aquisiçã==o, observada a redação do dispositivo.
+- § 3º — Regra especial: 
+	- Aplica-se quando a empresa ==🟠iniciar suas atividades após a aquisição ou menos de dois anos antes dela==.
+	- Período de apuração: ==🟠três primeiros anos posteriores== à aquisição.
+
+![[Pasted image 20261221215631.png]]
+
+Existem dois importantes entendimentos do STF:
 - [[Tema nº 796 (STF)]]
+- [[Tema nº 1.348 (STF)]]
 
 ---
 ## Capítulo III - Da Isenção
@@ -48,11 +116,22 @@ O **Imposto Sobre a Transmissão "Inter Vivos", a Qualquer Título, Por Ato Oner
 
 O artigo prevê isenção do ITBI para promitentes compradores ou mutuários de imóveis edificados adquiridos por meio da SUHAB (Superintendência de Habitação do Amazonas), ou da entidade que venha a sucedê-la.
 
-### Requisitos cumulativos
+#### Inciso I — Beneficiários da isenção
+
+São beneficiários da isenção:
+- **Promitentes compradores:** pessoas que celebraram compromisso de compra e venda do imóvel;
+- **Mutuários:** pessoas que adquiriram o imóvel mediante financiamento habitacional.
+
+Em ambos os casos, deve se tratar de imóvel edificado adquirido por intermédio da **Superintendência de Habitação do Amazonas (SUHAB)** ou da entidade que vier a sucedê-la.
+
+#### Parágrafo único — Requisitos cumulativos
 
 Para ter direito à isenção, é necessário cumprir as duas condições:
-- a) **Destinação residencial própria**: o imóvel deve ser destinado à **moradia do adquirente**, que ==🔴não pode possuir outro imóvel==.
-- b) **Limite de valor**: o valor do imóvel não pode ultrapassar ==🟠29.000 UFIR==.
+- **Destinação residencial própria**: o imóvel deve ser destinado à **moradia do adquirente**
+- Adquirente ==🔴não pode possuir outro imóvel==.
+- **Limite de valor**: o valor do imóvel não pode ultrapassar ==🟠29.000 UFIR==.
+
+![[Pasted image 20261221221801.png]]
 
 ---
 ## Capítulo IV - Do Contribuinte e Responsáveis
