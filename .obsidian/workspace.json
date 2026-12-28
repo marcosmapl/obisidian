@@ -13,12 +13,20 @@
             "state": {
               "type": "markdown",
               "state": {
+<<<<<<< HEAD
                 "file": "Concursos/Direito Tributário/18 - Jurisprudência/MOC — Jurisprudência e Súmulas Vinculantes em Matéria Tributária.md",
+=======
+                "file": "Concursos/Legislação Tributária Municipal/Lei 459_1998 e Decreto 4818_2000 (ITBI).md",
+>>>>>>> c82128932fb5696942ebf19c96000a0fa29ab068
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
+<<<<<<< HEAD
               "title": "MOC — Jurisprudência e Súmulas Vinculantes em Matéria Tributária"
+=======
+              "title": "Lei 459_1998 e Decreto 4818_2000 (ITBI)"
+>>>>>>> c82128932fb5696942ebf19c96000a0fa29ab068
             }
           }
         ]
@@ -83,7 +91,11 @@
       }
     ],
     "direction": "horizontal",
+<<<<<<< HEAD
     "width": 319.9207649230957
+=======
+    "width": 368.3029365539551
+>>>>>>> c82128932fb5696942ebf19c96000a0fa29ab068
   },
   "right": {
     "id": "3f0199eed23fed12",
@@ -99,7 +111,11 @@
             "state": {
               "type": "outline",
               "state": {
+<<<<<<< HEAD
                 "file": "Concursos/Direito Tributário/18 - Jurisprudência/MOC — Jurisprudência e Súmulas Vinculantes em Matéria Tributária.md",
+=======
+                "file": "Concursos/Legislação Tributária Municipal/Lei 459_1998 e Decreto 4818_2000 (ITBI).md",
+>>>>>>> c82128932fb5696942ebf19c96000a0fa29ab068
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -124,7 +140,25 @@
             }
           },
           {
+<<<<<<< HEAD
             "id": "87a93e6f4eb2be55",
+=======
+            "id": "636597903f1696fb",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "2d7ba0e625a684d8",
+>>>>>>> c82128932fb5696942ebf19c96000a0fa29ab068
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -153,6 +187,7 @@
   },
   "active": "6aec7533726ffb6b",
   "lastOpenFiles": [
+<<<<<<< HEAD
     "Concursos/Direito Tributário/18 - Jurisprudência/RE 605.223 de 2020 RS STF.md",
     "Concursos/Direito Tributário/18 - Jurisprudência/MOC — Jurisprudência e Súmulas Vinculantes em Matéria Tributária.md",
     "Concursos/Direito Tributário/18 - Jurisprudência/Tema nº 296 (STF).md",
@@ -195,6 +230,45 @@
     "Media/Pasted image 20261221214515.png",
     "Media/Pasted image 20261221213521.png",
     "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título I — Das Pessoas Naturais (arts. 1º a 39)",
+=======
+    "Media/Pasted image 20261222163435.png",
+    "Media/Pasted image 20261222163125.png",
+    "Media/Pasted image 20261222162732.png",
+    "Concursos/Legislação Tributária Municipal/Decreto 4.818 de 2000 (ITBI).md",
+    "Concursos/Legislação Tributária Municipal/Lei 459_1998 e Decreto 4818_2000 (ITBI).md",
+    "Media/Pasted image 20261222160145.png",
+    "Media/Pasted image 20261222160115.png",
+    "Media/Pasted image 20261222160113.png",
+    "Media/Pasted image 20261222160056.png",
+    "Media/Pasted image 20261222160033.png",
+    "Media/Pasted image 20261222151214.png",
+    "Media/Pasted image 20261222151019.png",
+    "Concursos/Legislação Tributária Municipal/Decreto Lei nº 356 de 1968.md",
+    "Concursos/Legislação Tributária Municipal/Decreto nº 61.244 de 1967.md",
+    "Concursos/Legislação Tributária Municipal/Decreto nº 6.759 de 2009.md",
+    "Media/Pasted image 20261221221801.png",
+    "Concursos/Direito Tributário/18 - Jurisprudência/Tema nº 1.348 (STF).md",
+    "Concursos/Legislação Tributária Municipal/Lei Complementar nº 101 de 2000 (LRF).md",
+    "Concursos/Legislação Tributária Municipal/MOC — Legislação Tributária Municipal.md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Da Distribuição da Receita Retida para Fins de Transição (arts. 114 a 116).md",
+    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/MOC — Análise das Demonstrações Contábeis.md",
+    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/02 - Índices de Rentabilidade/MOC — Índices de Rentabilidade.md",
+    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/MOC — Índices de Lucratividade.md",
+    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/Margem Bruta (MB).md",
+    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/Margem Líquida (ML).md",
+    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/Margem Operacional (MO).md",
+    "Concursos/Direito Processual Penal/MOC — Direito Processual Penal.md",
+    "Concursos/Direito Processual Penal/01 - Do Inquérito Policial/MOC — Do Inquérito Policial.md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/03 - Da Ausência (arts. 22 a 39).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/01 - Da Personalidade e da Capacidade (arts. 1º a 10).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/02 - Dos Direitos da Personalidade (arts. 11 a 21).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas",
+    "Concursos/Direito Civil/03 - Código Civil/Desconsideração da Personalidade.md",
+    "Concursos/Direito Civil/03 - Código Civil/MOC — Código Civil.md",
+    "Concursos/Direito Constitucional/05 - Da Nacionalidade/MOC — Da Nacionalidade.md",
+    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, II - Naturalização.md",
+    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, I - Brasileiros natos.md",
+>>>>>>> c82128932fb5696942ebf19c96000a0fa29ab068
     "Concursos/Direito Constitucional/20 - Controle de Constitucionalidade",
     "Concursos/Direito Constitucional/19 - Tributação e Orçamento",
     "Concursos/Direito Constitucional/18 - Ordem Econômica e Financeira",

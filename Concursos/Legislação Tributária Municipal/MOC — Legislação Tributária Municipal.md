@@ -26,7 +26,7 @@
 ---
 ## ITBI
 
-- [[Lei nº 459 de 1998 (ITBI)]]
+- [[Lei 459_1998 e Decreto 4818_2000 (ITBI)]]
 - [[Decreto 4.818 de 2000 (ITBI)]]
 
 ---
