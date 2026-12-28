@@ -1,0 +1,2 @@
+
+- **STF - Tema 296:** É **taxativa** a lista de serviços sujeitos ao ISS a que se refere o art. 156, III, da Constituição Federal, admitindo-se, **contudo, a incidência do tributo sobre as atividades inerentes aos serviços elencados em lei** **em razão da interpretação extensiva.**

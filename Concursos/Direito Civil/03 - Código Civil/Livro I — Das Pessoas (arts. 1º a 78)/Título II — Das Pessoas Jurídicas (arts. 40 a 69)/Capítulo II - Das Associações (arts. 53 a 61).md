@@ -1,4 +1,5 @@
 
+[[MOC — Código Civil]] · Livro I · Título II · Capítulo II
 
 - É a união de pessoas, **sem finalidade lucrativa** (seu objetivo pode ser moral, cultural, esportivo, beneficente, etc.).
 - Liberdade de associação para fins lícitos (art. 5°, XVII, CF/88).

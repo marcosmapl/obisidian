@@ -26,7 +26,7 @@ Todos os custos de **aquisição e de transformação**, bem como outros **cus
 
 É feita peça comparação entre o Custo e o [[Valor Realizável Líquido (VRL)]], dos dois, o menor!
 
-> **🚨 VRL é diferente de [[Valor Justo]]** 
+> **🚨 VRL é diferente de [[Valor Justo (VJ)]]** 
 
 > 🚨 VRL: é um valor específico para a entidade, ao passo que o valor justo não é. 
 

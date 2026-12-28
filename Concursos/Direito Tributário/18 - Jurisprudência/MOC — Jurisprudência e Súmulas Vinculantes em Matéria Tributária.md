@@ -17,7 +17,7 @@ updated: 2026-01-05T21:40:00
 
 - [[SV nº 19 (STF)]] ➡️ Taxa de **Coleta de lixo** para imóveis
 - [[SV nº 29 (STF)]] ➡️ Taxa com **BC de imposto**
-- [[SV nº 31 (STF)]] ➡️ ISSQN sobre **Locação de Bens Móveis**
+- [[SV nº 31 (STF)]] ➡️ Não incide ISSQN sobre **Locação de Bens Móveis**
 - [[SV nº 41 (STF)]] ➡️ Taxa de serviço de **Iluminação Pública**
 - [[SV nº 50 (STF)]] ➡️ Alteração prazo de recolhimento do tributo e **princípio da anterioridade**
 - [[SV nº 52 (STF)]] ➡️ **Imunidade ao IPTU** quanto ao **aluguel para terceiros**.
@@ -47,6 +47,7 @@ updated: 2026-01-05T21:40:00
 ---
 ## Temas
 
+- [[Tema nº 296 (STF)]]
 - [[Tema nº 796 (STF)]]
 - [[Tema nº 1140 (STF)]]
 - [[Tema de Repercussão Geral 1.035 (STF)]]
@@ -58,6 +59,7 @@ updated: 2026-01-05T21:40:00
 - [[RE 175.385 de 1994 SC STF]] ➡️ **Restituição** do Empréstimo Compulsório
 - [[RE 222.252 de 2001 SP STF]] ➡️ **Taxa de Fiscalização**
 - [[RE 576.321 de 2008 SP STF]] ➡️ **Taxa de Limpeza Pública**
+- [[RE 605.223 de 2020 RS STF]] ➡️ ISSQN sobre medicamentos manipulados sob encomenda
 - [[RE 789.218  de 2014 MG STF]] ➡️ **Emissão de Carnê**
 - [[RE 1.253.706 de 2020 RS STF]] ➡️ **Revogação de Benefício Fiscal**
 - [[RE 1.417.155 de 2025 RN STF]] ➡️ **Taxa de Prevenção e Combate a Incêndio, Busca e Salvamento**

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Legislação Tributária Municipal/Lei nº 459 de 1998 (ITBI).md",
+                "file": "Concursos/Direito Tributário/18 - Jurisprudência/MOC — Jurisprudência e Súmulas Vinculantes em Matéria Tributária.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lei nº 459 de 1998 (ITBI)"
+              "title": "MOC — Jurisprudência e Súmulas Vinculantes em Matéria Tributária"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "\"LRF\"",
+                "query": "Goodwill",
                 "matchingCase": true,
                 "explainSearch": true,
                 "collapseAll": false,
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 325.39799880981445
+    "width": 319.9207649230957
   },
   "right": {
     "id": "3f0199eed23fed12",
@@ -99,7 +99,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Legislação Tributária Municipal/Lei nº 459 de 1998 (ITBI).md",
+                "file": "Concursos/Direito Tributário/18 - Jurisprudência/MOC — Jurisprudência e Súmulas Vinculantes em Matéria Tributária.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -124,21 +124,7 @@
             }
           },
           {
-            "id": "636597903f1696fb",
-            "type": "leaf",
-            "state": {
-              "type": "all-properties",
-              "state": {
-                "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-archive",
-              "title": "Todas as propriedades"
-            }
-          },
-          {
-            "id": "b699a3abf6b61363",
+            "id": "87a93e6f4eb2be55",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -167,51 +153,51 @@
   },
   "active": "6aec7533726ffb6b",
   "lastOpenFiles": [
+    "Concursos/Direito Tributário/18 - Jurisprudência/RE 605.223 de 2020 RS STF.md",
+    "Concursos/Direito Tributário/18 - Jurisprudência/MOC — Jurisprudência e Súmulas Vinculantes em Matéria Tributária.md",
+    "Concursos/Direito Tributário/18 - Jurisprudência/Tema nº 296 (STF).md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)/MOC — CPC 15.md",
+    "Media/Pasted image 20261226183030.png",
+    "Concursos/Contabilidade Geral/05 - Ativo/Goodwill.md",
+    "Concursos/Contabilidade Geral/04 - Balanço Patrimonial (BP)/Valor Justo (VJ).md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)/Valor Justo (VJ).md",
+    "Concursos/Contabilidade Geral/05 - Ativo/Ativo Não Circulante.md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)/Mais-Valia.md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)/Valor de Mercado (VM).md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)/Valor Contábil (VC).md",
+    "Concursos/Contabilidade Geral/01 - Conceitos Fundamentais/MOC — Conceitos Fundamentais.md",
+    "Concursos/Contabilidade Geral/08 - Demonstração do Resultado do Exercício (DRE)/Demonstração do Resultado do Exercício (DRE).md",
+    "Concursos/Contabilidade Geral/08 - Demonstração do Resultado do Exercício (DRE)/MOC — Demonstração do Resultado do Exercício (DRE).md",
+    "Cisão (Sociedades).md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)/Incorporação (Sociedades).md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)/Fusão (Sociedades).md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)/Transformação (Sociedades).md",
+    "Media/Pasted image 20261225182459.png",
+    "Media/Pasted image 20261225182424.png",
+    "Media/Pasted image 20261225182244.png",
+    "Media/Pasted image 20261225182004.png",
+    "Media/Pasted image 20261225181910.png",
+    "Concursos/Contabilidade Geral/17 - CPC 16 (Estoques)/MOC — CPC 16.md",
+    "Concursos/Direito Civil/03 - Código Civil/MOC — Código Civil.md",
+    "Concursos/Contabilidade Geral/17 - CPC 15 (Combinação de Negócios)",
+    "Concursos/Direito Civil/03 - Código Civil/Livro II — Do Direito de Empresa (arts. 966 a 1.195)/Título II — Da Sociedade (arts. 981 a 1.141)",
+    "Concursos/Direito Civil/03 - Código Civil/Livro II — Do Direito de Empresa (arts. 966 a 1.195)",
+    "Concursos/Direito Civil/03 - Código Civil/Livro II — Do Direito de Empresa (arts. 966 a 1.195)/Título II — Da Sociedade (arts. 981 a 1.141)/Seção III — Da Administração (arts. 1.010 a 1.021).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título III — Do Domicílio (arts. 70 a 78)/Capítulo Único - Do Domicílio (arts. 70 a 78).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título II — Das Pessoas Jurídicas (arts. 40 a 69)/Capítulo III - Das Fundações (arts. 62 a 69).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título II — Das Pessoas Jurídicas (arts. 40 a 69)/Capítulo II - Das Associações (arts. 53 a 61).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título II — Das Pessoas Jurídicas (arts. 40 a 69)/Capítulo I - Disposições Gerais (arts. 40 a 52).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título I — Das Pessoas Naturais (arts. 1º a 39)/Capítulo III - Da Ausência (arts. 22 a 39).md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título III — Do Domicílio (arts. 70 a 78)",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título II — Das Pessoas Jurídicas (arts. 40 a 69)",
     "Media/Pasted image 20261221221801.png",
-    "Concursos/Direito Tributário/18 - Jurisprudência/Tema nº 796 (STF).md",
-    "Concursos/Legislação Tributária Municipal/Lei nº 459 de 1998 (ITBI).md",
-    "Concursos/Direito Tributário/18 - Jurisprudência/Tema nº 1.348 (STF).md",
     "Media/Pasted image 20261221215631.png",
     "Media/Pasted image 20261221214515.png",
     "Media/Pasted image 20261221213521.png",
-    "Concursos/Legislação Tributária Municipal/Lei Complementar nº 101 de 2000 (LRF).md",
-    "Media/Pasted image 20261221161945.png",
-    "Media/Pasted image 20261221161926.png",
-    "Media/Pasted image 20261221161906.png",
-    "Media/Pasted image 20261221161844.png",
-    "Media/Pasted image 20261221161745.png",
-    "Media/Pasted image 20261221153023.png",
-    "Media/Pasted image 20261221152904.png",
-    "Concursos/Legislação Tributária Municipal/MOC — Legislação Tributária Municipal.md",
-    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Da Distribuição da Receita Retida para Fins de Transição (arts. 114 a 116).md",
-    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/MOC — Análise das Demonstrações Contábeis.md",
-    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/02 - Índices de Rentabilidade/MOC — Índices de Rentabilidade.md",
-    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/MOC — Índices de Lucratividade.md",
-    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/Margem Bruta (MB).md",
-    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/Margem Líquida (ML).md",
-    "Concursos/Contabilidade Geral/20 - Análise das Demonstrações Contábeis/01 - Índices de Lucratividade/Margem Operacional (MO).md",
-    "Concursos/Direito Processual Penal/MOC — Direito Processual Penal.md",
-    "Concursos/Direito Processual Penal/01 - Do Inquérito Policial/MOC — Do Inquérito Policial.md",
-    "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/03 - Da Ausência (arts. 22 a 39).md",
-    "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/01 - Da Personalidade e da Capacidade (arts. 1º a 10).md",
-    "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas/02 - Dos Direitos da Personalidade (arts. 11 a 21).md",
-    "Concursos/Direito Civil/03 - Código Civil/Livro I - Das Pessoas/Título I - Das pessoas",
-    "Concursos/Direito Civil/03 - Código Civil/Desconsideração da Personalidade.md",
-    "Concursos/Direito Civil/03 - Código Civil/MOC — Código Civil.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/MOC — Da Nacionalidade.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, II - Naturalização.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, I - Brasileiros natos.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, caput - Nacionalidade.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 5º - Reaquisição.md",
-    "Concursos/Direito Constitucional/05 - Da Nacionalidade/Art. 12, § 4º, II - Renúncia expressa.md",
+    "Concursos/Direito Civil/03 - Código Civil/Livro I — Das Pessoas (arts. 1º a 78)/Título I — Das Pessoas Naturais (arts. 1º a 39)",
     "Concursos/Direito Constitucional/20 - Controle de Constitucionalidade",
     "Concursos/Direito Constitucional/19 - Tributação e Orçamento",
     "Concursos/Direito Constitucional/18 - Ordem Econômica e Financeira",
-    "Concursos/Direito Constitucional/17 - Ordem Social",
-    "Concursos/Direito Constitucional/16 - Defesa do Estado e Instituições Democráticas",
-    "Concursos/Direito Constitucional/15 - Intervenção Federal e Estadual",
-    "Concursos/Direito Constitucional/14 - Funções Essenciais à Justiça",
-    "Concursos/Direito Constitucional/13 - Poder Judiciário",
-    "Concursos/Direito Constitucional/12 - Poder Executivo"
+    "Concursos/Direito Constitucional/17 - Ordem Social"
   ]
 }

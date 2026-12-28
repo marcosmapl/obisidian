@@ -2,7 +2,7 @@
 
 O **Goodwill** é aquilo que a empresa compradora está pagando **a mais do que o valor justo dos ativos líquidos identificáveis**.
 
-$$ Valor Pago = Valor Justo + Goodwill $$
+$$ Goodwill = Valor Pago - Valor Justo $$
 
 > **Mais Valia** ⇒ É a **diferença** entre o **Valor Justo e o Valor Contábil** dos ativos líquidos.
 
@@ -72,3 +72,10 @@ C – Disponibilidade (Valor Pago)
 🚨O **Investimento** ficará registrado por um valor **Maior** do **que o Valor Pago.**
 
 **⚠️ Compra Vantajosa ⇒** **Receita** no Resultado do Período.
+
+---
+## Tópicos Relacionados
+
+- [[Mais-Valia]]
+- [[Valor Justo (VJ)]]
+- [[Valor Contábil (VC)]]

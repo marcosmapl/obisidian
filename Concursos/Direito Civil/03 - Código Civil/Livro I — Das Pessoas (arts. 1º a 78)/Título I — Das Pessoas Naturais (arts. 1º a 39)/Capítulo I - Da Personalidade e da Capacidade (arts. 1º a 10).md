@@ -6,7 +6,7 @@ updated: 2026-12-20T08:57:00
 ---
 
 
-[[MOC — Código Civil]] · Livro I · Título I · Capítulo II
+[[MOC — Código Civil]] · Livro I · Título I · Capítulo I
 
 ## Art. 2º - Personalidade
 

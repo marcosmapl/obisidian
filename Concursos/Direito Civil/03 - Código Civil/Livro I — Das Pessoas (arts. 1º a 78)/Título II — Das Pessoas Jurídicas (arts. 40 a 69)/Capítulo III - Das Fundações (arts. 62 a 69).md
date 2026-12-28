@@ -1,4 +1,6 @@
 
+[[MOC — Código Civil]] · Livro I · Título II · Capítulo III
+
 
 - Dotação especial de bens livres, destinada a um determinado fim (finalidade específica, conforme previsto no artigo 62, parágrafo único, CC)
 - **Instituição -** por escritura pública ou testamento

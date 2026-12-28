@@ -7,7 +7,7 @@ updated: 2026-12-20T09:01:00
 
 [[MOC — Código Civil]] · Livro I · Título I · Capítulo III
 
-A **ausência** protege os bens de quem desaparece sem notícias e deixa o patrimônio sem administração adequada. Primeiro, o juiz preserva os bens. Depois, os sucessores podem receber a posse provisória. A morte só se presume, nessa via, quando a lei autoriza a abertura da **sucessão definitiva**. Nas hipóteses excepcionais do art. 7º, a morte presumida pode ser declarada sem o procedimento de ausência. [[01 - Da Personalidade e da Capacidade (arts. 1º a 10)#Art. 6º - Fim da Personalidade|Rever os arts. 6º e 7º]]
+A **ausência** protege os bens de quem desaparece sem notícias e deixa o patrimônio sem administração adequada. Primeiro, o juiz preserva os bens. Depois, os sucessores podem receber a posse provisória. A morte só se presume, nessa via, quando a lei autoriza a abertura da **sucessão definitiva**. Nas hipóteses excepcionais do art. 7º, a morte presumida pode ser declarada sem o procedimento de ausência. [[Capítulo I - Da Personalidade e da Capacidade (arts. 1º a 10)#Art. 6º - Fim da Personalidade|Rever os arts. 6º e 7º]]
 
 | Fase | Quando avançar | Efeito principal |
 |---|---|---|
