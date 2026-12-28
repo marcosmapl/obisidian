@@ -18,5 +18,5 @@ A média harmônica é muito utilizada quando precisamos trabalhar com **grandez
 ## Tópicos Relacionados
 
 - [[Média Aritmética]]
-- [[Concursos/Contabilidade Geral/17 - CPC 16 (Estoques)/Média Ponderada]]
+- [[Concursos/Contabilidade Geral/31 - CPC 16 (Estoques)/Média Ponderada]]
 - [[Média Geométrica]]
