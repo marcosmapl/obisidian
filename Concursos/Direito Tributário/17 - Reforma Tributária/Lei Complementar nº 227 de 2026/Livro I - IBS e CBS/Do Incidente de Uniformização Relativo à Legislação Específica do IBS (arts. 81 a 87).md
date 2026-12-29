@@ -1,12 +1,7 @@
 
-## Incidente de Uniformização Relativo à Legislação Específica do IBS
+## Art. 81 - Incidente de Uniformização Relativo à Legislação Específica do IBS
 
-_Arts. 81 a 87 da LC 227/26_
-
-O Incidente de Uniformização é um instrumento de natureza diferente dos recursos. Esse mecanismo nasce da necessidade sistêmica de **padronizar o entendimento jurídico** sobre a legislação específica do IBS.
-
-A LC 227/26 prevê **duas hipóteses distintas** de incidente:  com regras bastante diferentes entre si quanto a legitimados, requisitos formais e efeitos sobre a exigibilidade do crédito.
-
+O Incidente de Uniformização é um instrumento de natureza diferente dos recursos. Esse mecanismo nasce da ==🟠necessidade sistêmica de padronizar o entendimento jurídico sobre a legislação específica do IBS==.
 
 |                   | **Matérias repetitivas**                                                                                                       | **Não aplicação de provimento vinculante**                                 |
 | ----------------- | ------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |

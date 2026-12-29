@@ -1,8 +1,6 @@
 
 
-## NORMAS PROCESSUAIS
-
-_Art. 54 a 66 da LC 227/26_
+## Art. 54 - Disposições Preliminares
 
 O ==🔵processo administrativo do IBS== abrange:
 
@@ -13,11 +11,8 @@ O ==🔵processo administrativo do IBS== abrange:
 
 ⚠️ O PAT da CBS continua regido, majoritariamente, pelo Decreto 70.235/72. Entretanto, na LC 214/2025 há previsão de **convênios** para fiscalização e julgamento conjunto em processos de **pequeno valor**.
 
-### 1.1 PRINCÍPIOS NORTEADORES
-
-_Art. 55 da LC 227/25_
-
-O art. 55 apresenta um extenso rol de princípios. Entretanto, mais importante do que decorá-los é compreender a lógica que orienta o sistema.
+---
+## Art. 55 - Princípios
 
 | Grupo                                                                      | Princípios                                                                    |
 | -------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
@@ -27,33 +22,41 @@ O art. 55 apresenta um extenso rol de princípios. Entretanto, mais importante d
 | **Dinâmica do Processo**<br>como o processo deve caminhar                  | Cooperação;<br>Razoável Duração;<br>Segurança Jurídica;<br>Celeridade.        |
 
 ---
-## FORMA DOS ATOS E TERMOS PROCESSUAIS
+## Art. 56 - Da Forma dos Atos e Termos Processuais
 
-_Arts. 56 a 61 da LC 227/25_
-
-As regras que disciplinam a forma dos atos e termos processuais visam modernizar, desburocratizar e tornar mais eficiente a relação entre contribuinte e Administração Tributária.
-
-Além disso, adotam o **formalismo moderado**, priorizando a finalidade do ato em vez de exigências formais excessivas, e estabelecem o padrão digital, sob gestão do CGIBS, para garantir maior **celeridade** e **segurança** jurídica.
-
-| REGRA                       | DETALHAMENTO                                                                                                                                                                                                                                                                                          |
-| --------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Forma livre**             | - Os atos **independem de forma determinada**, salvo exigência legal expressa;<br>- Se praticados de outro modo, serão válidos se **atingirem a finalidade**.                                                                                                                                         |
-| **Processo eletrônico**     | - Formação, tramitação e julgamento em ==🔵sistema eletrônico== do CGIBS;<br>- **Documentos digitalizados** pela administração tributária têm o **mesmo valor probante dos originais físicos**;<br>- Documentos eletrônicos com garantia de **autoria** e **integridade** são considerados originais. |
-| **Capacidade Postulatória** | - Diferentemente do processo judicial, ==não é obrigatória a presença de advogado==. <br>- O próprio contribuinte pode **atuar diretamente** ou nomear qualquer **procurador,** sem exigência de formação específica.                                                                                 |
-| **Garantias**               | - Devido processo legal;<br>- Contraditório e ampla defesa (por escrito);<br>- Possibilidade de sustentação oral.                                                                                                                                                                                     |
-
-💡 Erro na denominação da peça processual: nome errado dado à peça **não** prejudica o contribuinte, desde que o **prazo** e a **substância** estejam **corretos**
+- Os atos ==🟠independem de forma determinada==, salvo exigência legal expressa;
+- Se praticados de outro modo, serão ==🟢válidos se atingirem a finalidade==.
+- Formalizados, tramitados, comunicados e transmitidos em ==🟠formato eletrônico==, em sistema eletrônico do CGIBS.
+- Documentos digitalizados pela administração tributária têm o ==🟠mesmo valor probante dos originais físicos==;
 
 ---
-## PRAZOS
+## Art. 57 - Julgamento
 
-_Arts. 62 e 63 da LC 227/25_
+- Formação, tramitação e julgamento em ==🟠formato eletrônico==, em sistema eletrônico do CGIBS.
 
-O Processo Administrativo Tributário do IBS adota a contagem em **dias úteis**:
+---
+## Art. 59 - Atuação direta
 
-- exclui-se o dia do início;
-- inclui-se o dia do vencimento;
-- e os prazos só começam e terminam em dias de expediente normal.
+- Diferentemente do processo judicial, ==não é obrigatória a presença de advogado==. 
+- O próprio contribuinte pode **atuar diretamente** ou nomear qualquer **procurador,** sem exigência de formação específica.
+
+---
+## Art. 60 - Garantias
+
+- Devido processo legal;
+- Contraditório e ampla defesa (por escrito);
+- Permitida a sustentação oral.
+- Todas as provas que dispuser, desde que produzidas na forma e nos prazos legais.
+
+💡 Decorrido o prazo, extingue-se automaticamente o direito de a parte praticá-lo, salvo se provar que não o realizou por justa causa, caso fortuito ou força maior.
+
+---
+## Art. 62 - Prazos
+
+- Somente ==🟠dias úteis==;
+- ==🔴Exclui-se o dia do início==;
+- ==🟢Inclui-se o dia do vencimento==;
+- Só ==🟠começam e terminam em dias de expediente normal==.
 
 ✅ **Prazo Geral**: Se a lei for omissa, o prazo para atos da parte é de **10 dias**
 
@@ -73,11 +76,9 @@ Não se considera dia de expediente normal se o sistema do CGIBS estiver indispo
 - entre 23h e 24h.
 
 ---
-## INTIMAÇÕES
+## Art. 64 - Intimações
 
-_Art. 64 da LC 227/25_
-
-As intimações no PAT do IBS são feitas, preferencialmente, por meio do **Domicílio Tributário Eletrônico** (DTE), sendo consideradas pessoais para todos os efeitos legais.
+- Feitas por intermédio do Domicílio Tributário Eletrônico (DTE) ou por meio do sistema de comunicação eletrônica (RFB e CGIBS).
 
 📝 **Intimação pessoal**: ainda possível, dentro ou fora da repartição, comprovada por **assinatura** ou **certidão de recusa**.
 
@@ -88,12 +89,14 @@ As intimações no PAT do IBS são feitas, preferencialmente, por meio do **Dom
 |No dia em que o contribuinte realizar a consulta ao sistema|Após **10 dias da entrega** no DTE, caso **não** haja consulta|
 
 ---
-## VÍCIOS E NULIDADES
+## Art. 65 Vícios de Legalidade
 
-_Arts. 65 e 66 da LC 227/25_
+- A administração tributária deve anular os próprios ato, quando eivados de ==🟠vício de legalidade==.
 
-A LC 227/26 consagra o princípio da **autotutela,** determinando que a Administração deve anular seus próprios atos quando ilegais. Entre as situações que ensejam nulidades, encontram-se:
+---
+## Art. 66 - Situações de nulidade
 
+Entre as situações que ensejam nulidades, encontram-se:
 - ato praticado por autoridade/órgão/servidor **incompetente** ou **impedido;**
 - atos praticados com **preterição do direito de defesa**;
 - decisão **não fundamentada**;

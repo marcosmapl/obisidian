@@ -1,10 +1,6 @@
 
 
 
-Em primeiro plano, é essencial compreender a diferença conceitual entre **procedimento fiscal** e **contencioso administrativo**, assim como os efeitos práticos relevantes dos dois institutos.
-
-O procedimento fiscal é a **fase pré‑contenciosa**. Segundo a Lei Complementar 214/2025, inicia-se com um dos seguintes marcos:
-
 ⚖️ **LC 214/25**
 
 Art. 328. O **procedimento fiscal** tem início com:
@@ -25,15 +21,12 @@ Art. 328, § 1º O **início do procedimento fiscal** ==exclui a espontaneidade 
 
 O **contencioso administrativo tributário**, por sua vez, é a fase em que **já existe controvérsia** e se instaura com o **ato de impugnação** apresentado pelo sujeito passivo em face do **crédito tributário formalizado**.
 
-## DISPOSIÇÕES GERAIS
+---
+## Art. 67 - Disposições Gerais
 
-_Arts. 67 e 68 da LC 227/25_
 
-Em seu Art. 67, a Lei Complementar 227/2026 determina que:
-
-⚖️ Art. 67. O contencioso administrativo tributário **instaura-se pelo ato de impugnação** em face do crédito tributário formalizado por meio de lançamento de ofício.
-
-Essa impugnação deve ser apresentada no prazo de **20 (vinte) dias** contados da intimação do lançamento.
+- O ==🔵contencioso administrativo tributário== instaura-se pelo ==🔵ato de impugnação== em face do ==🟠crédito tributário formalizado por meio de lançamento de ofício==.
+- Prazo de **20 (vinte) dias** contados da intimação do lançamento.
 
 - Se o sujeito passivo reconhecer parcialmente o crédito lançado, o montante incontroverso será encaminhado à cobrança administrativa.
 
@@ -43,11 +36,11 @@ Essa impugnação deve ser apresentada no prazo de **20 (vinte) dias** contado
 | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Exceção     | I – impossibilidade por **justa causa**, **força maior**, fato ou direito **superveniente;**<br><br>II – provas destinadas a contrapor **alegações posteriormente trazidas** aos autos. |
 **Procedimento:**
+- A prova apresentada após a impugnação será ==🟠apreciada diretamente pela instância== perante a qual se encontrar o processo;
+- A parte ==🟠contrária será intimada para se manifestar==.
 
-- A prova apresentada após a impugnação será apreciada diretamente pela instância perante a qual se encontrar o processo;
-- A parte contrária será intimada para se manifestar.
-
-### Indeferimento Liminar
+---
+## Art. 68 - Indeferimento Liminar
 
 A autoridade competente indeferirá a impugnação ou recurso se for:
 
@@ -64,13 +57,15 @@ A autoridade competente indeferirá a impugnação ou recurso se for:
 💡Apenas impugnação e recurso **tempestivos** suspendem a exigibilidade do crédito.
 
 ---
-## DILIGÊNCIAS
+## Art. 69 - Diligências
 
-_Arts. 69 a 71 da LC 227/25_
 
-A autoridade julgadora possui o poder de determinar quaisquer **diligências,** independentemente de pedido das partes, não ficando adstrita às razões de fato ou de direito que lhe foram apresentadas.
+A ==🟠autoridade julgadora possui o poder de determinar quaisquer diligências==, independentemente de pedido das partes, não ficando adstrita às razões de fato ou de direito que lhe foram apresentadas.
 
 Essa decisão deve ser **motivada** e, uma vez deliberada, a autoridade incumbida de cumpri‑la não pode recusar.
+
+---
+## Art. 70 - Prazos para cumprimento da diligência
 
 | PRAZOS                    | REGRA                                                                                                                                                    |
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -78,15 +73,13 @@ Essa decisão deve ser **motivada** e, uma vez deliberada, a autoridade incumb
 | Manifestação da parte     | **20 (vinte) dias** (úteis, conforme art. 62)                                                                                                            |
 
 ---
-## DESISTÊNCIA
-
-_Art. 72 da LC 227/25_
+## Art. 72 - Desistência
 
 A desistência na esfera administrativa pode se dar de duas formas:
 
-|**EXPRESSA**|**TÁCITA**|
-|---|---|
-|Por meio de **pedido formal** do sujeito passivo|a) **pagamento, parcelamento** ou **compensação** do crédito em litígio;<br><br>b) propositura de **ação judicial** sobre a mesma matéria objeto do processo administrativo;<br><br>c) **não** apresentação tempestiva do **recurso.**|
+| **EXPRESSA**                                     | **TÁCITA**                                                                                                                                                                                                                             |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Por meio de **pedido formal** do sujeito passivo | a) **pagamento, parcelamento** ou **compensação** do crédito em litígio;<br><br>b) propositura de **ação judicial** sobre a mesma matéria objeto do processo administrativo;<br><br>c) **não** apresentação tempestiva do **recurso.** |
 
 ✅ Desistência por ação judicial
 
@@ -96,33 +89,22 @@ A desistência na esfera administrativa pode se dar de duas formas:
 Se houver vários interessados no mesmo processo, a desistência só atinge quem a formulou ou incorreu nela.
 
 ---
-## REVELIA
-
-_Art. 73 da LC 227/25_
+## Art. 73 - Revelia
 
 A revelia ocorre quando o sujeito passivo **não** cumpre a **exigência** (pagamento ou parcelamento) ou **não** apresenta **defesa** (impugnação ou recurso) no prazo legal.
 
 ---
-## PROVIMENTOS VINCULANTES
-
-_Art. 74 da LC 227/25_
+## Art. 74 - Provimentos Vinculantes
 
 Os **provimentos vinculantes** no âmbito do contencioso administrativo do IBS são decisões ou enunciados que as autoridades julgadoras devem **obrigatoriamente observar**, sempre que ausentes fundamentos relevantes para distinção (_distinguishing_). Eles integram o sistema de precedentes obrigatórios, garantindo **uniformidade** e **segurança jurídica**, ao alinhar o julgamento administrativo à jurisprudência consolidada dos tribunais superiores e do próprio CGIBS.
 
 Entre esses provimentos, incluem-se:
-
 - Enunciados das súmulas vinculantes do STF;
-    
 - Decisões transitadas em julgado do STF em controle concentrado;
-    
 - Decisões transitadas em julgado do STF em controle difuso cuja execução tenha sido suspensa por resolução do Senado Federal;
-    
 - Decisões transitadas em julgado do STF (repercussão geral) e do STJ (recursos repetitivos);
-    
 - Súmulas editadas pelo CGIBS;
-    
 - Decisões da Câmara Nacional de Integração do Contencioso Administrativo do IBS e CBS em sede de recurso especial;
-    
 
 ✅ O julgador **PODE:**
 

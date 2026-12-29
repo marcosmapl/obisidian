@@ -1,7 +1,5 @@
 
-## PEDIDO DE RETIFICAÇÃO
-
-_Art. 80 da LC 227/26_
+## Art. 80 - Pedido de Retificação
 
 O pedido de retificação é instrumento de **integração** e **correção de decisões**, não sendo considerado uma espécie recursal. A apresentação tempestiva do pedido **interrompe** o prazo para interposição de recurso.
 

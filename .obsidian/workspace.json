@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)/Baixa e Divulgação do Imobilizado.md",
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Do Incidente de Uniformização Relativo à Legislação Específica do IBS (arts. 81 a 87).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Baixa e Divulgação do Imobilizado"
+              "title": "Do Incidente de Uniformização Relativo à Legislação Específica do IBS (arts. 81 a 87)"
             }
           }
         ]
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 438.5
+    "width": 387.5
   },
   "right": {
     "id": "1219de86dc973502",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)/Baixa e Divulgação do Imobilizado.md",
+                "file": "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Do Incidente de Uniformização Relativo à Legislação Específica do IBS (arts. 81 a 87).md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -112,17 +112,36 @@
             }
           },
           {
-            "id": "4e802859f44904e9",
+            "id": "4be8b4e6e63d028a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nova aba"
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
             }
           },
           {
-            "id": "b5e351ad780b392d",
+            "id": "782717888b8706c8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "fae9e4c35815c3c9",
             "type": "leaf",
             "state": {
               "type": "graph-analysis",
@@ -151,8 +170,24 @@
   },
   "active": "fe9ced21fef21bf1",
   "lastOpenFiles": [
-    "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)/MOC — CPC 27.md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/MOC — LC 227 de 2026.md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Do Pedido de Retificação (art. 80).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Das Espécies Recursais (arts. 75 a 79).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Recurso Especial (art. 323-G da LC nº 214 de 2025).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Recurso de Uniformização (Art. 79 da LC nº 227 de 2026).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Recurso Voluntário (Art. 78 da LC nº 227 de 2026).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Recurso de Ofício (Art. 77 da LC nº 227 de 2026).md",
+    "Media/Pasted image 20261229163008.png",
+    "Media/Pasted image 20261229162906.png",
+    "Media/Pasted image 20261229162758.png",
+    "Sem título.md",
+    "Media/Pasted image 20261229162534.png",
+    "Media/Pasted image 20261229162418.png",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Do Contencioso Administrativo Tributário (arts. 67 a 74).md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS/Das Normas Processuais (arts. 54 a 66).md",
     "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)/Baixa e Divulgação do Imobilizado.md",
+    "Concursos/Direito Tributário/17 - Reforma Tributária/Lei Complementar nº 227 de 2026/Livro I - IBS e CBS",
+    "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)/MOC — CPC 27.md",
     "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)/Depreciação do Imobilizado.md",
     "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)/Mensuração Posterior do Imobilizado.md",
     "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)/Reconhecimento e Custo do Imobilizado.md",
@@ -167,16 +202,6 @@
     "Concursos/Contabilidade Geral/05 - Ativo/Ativo Não Circulante.md",
     "Concursos/Contabilidade Geral/05 - Ativo/Ativo Intangível.md",
     "Concursos/Contabilidade Geral/05 - Ativo/Investimentos (Ativos).md",
-    "Concursos/Contabilidade Geral/05 - Ativo/Ativo Realizável a Longo Prazo (ARLP).md",
-    "Concursos/Contabilidade Geral/11 - Demonstração dos Fluxos de Caixa (DFC)/Atividades de Investimento (AI).md",
-    "Concursos/Contabilidade Geral/19 - CPC 04 (Ativo Intangível)/MOC — CPC 04.md",
-    "Concursos/Contabilidade Geral/41 - CPC 26 (Apresentação das Demonstrações Contábeis)/MOC — CPC 26.md",
-    "Concursos/Contabilidade Geral/63 - CPC 48 (Instrumentos Financeiros)/Hedge e Desreconhecimento (CPC 48).md",
-    "Concursos/Contabilidade Geral/63 - CPC 48 (Instrumentos Financeiros)/Perdas de Crédito Esperadas (CPC 48).md",
-    "Concursos/Contabilidade Geral/63 - CPC 48 (Instrumentos Financeiros)/Mensuração de Instrumentos Financeiros (CPC 48).md",
-    "Concursos/Contabilidade Geral/63 - CPC 48 (Instrumentos Financeiros)/Classificação de Instrumentos Financeiros (CPC 48).md",
-    "Concursos/Contabilidade Geral/62 - CPC 47 (Receita de Contrato com Cliente)/Custos, Saldos e Divulgação de Contratos (CPC 47).md",
-    "Concursos/Contabilidade Geral/62 - CPC 47 (Receita de Contrato com Cliente)/Reconhecimento da Receita (CPC 47).md",
     "Concursos/Contabilidade Geral/42 - CPC 27 (Ativo Imobilizado)"
   ]
 }
